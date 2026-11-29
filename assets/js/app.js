@@ -1,0 +1,176 @@
+(function () {
+  "use strict";
+  const C = window.CONFIG, I = window.I18N;
+
+  /* ---------- Langue ---------- */
+  const params = new URLSearchParams(location.search);
+  let lang = params.get("lang") || localStorage.getItem("mb-lang") || "fr";
+  if (!I[lang]) lang = "fr";
+  localStorage.setItem("mb-lang", lang);
+  const T = I[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = T.dir;
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const waLink = text => `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(text)}`;
+  const productUrl = ref => `${C.siteUrl}/produit.html?ref=${encodeURIComponent(ref)}`;
+  const enrich = p => ({ ...p, catLabel: T.cat[p.category] || p.category, colorLabel: p.color[lang] || p.color.fr });
+
+  const WA_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.3z"/></svg>';
+
+  /* ---------- En-tête / pied de page communs ---------- */
+  function shell() {
+    const other = lang === "fr" ? "ar" : "fr";
+    $("#header").innerHTML = `
+      <div class="wrap header-inner">
+        <a href="index.html" class="logo" aria-label="Maria Bag"><img src="images/logo.svg" alt="Maria Bag"></a>
+        <button class="lang-btn" type="button" data-lang="${other}">${T.switchTo}</button>
+      </div>`;
+    $(".lang-btn").addEventListener("click", e => {
+      localStorage.setItem("mb-lang", e.currentTarget.dataset.lang);
+      const p = new URLSearchParams(location.search); p.delete("lang");
+      location.search = p.toString();
+    });
+    $("#footer").innerHTML = `
+      <div class="wrap footer-inner">
+        <div>
+          <p class="footer-title">${T.contact}</p>
+          <a class="footer-wa" href="${waLink(T.waGeneral)}" target="_blank" rel="noopener">${WA_ICON}<span dir="ltr">${C.whatsappDisplay}</span></a>
+          <p class="muted"><a href="mailto:${C.email}">${C.email}</a> · <a href="${C.website}" target="_blank" rel="noopener">mariabag.com</a></p>
+        </div>
+        <p class="muted small">${T.footer}<br>© ${new Date().getFullYear()} Maria Bag</p>
+      </div>`;
+    const fab = document.createElement("a");
+    fab.className = "wa-fab"; fab.href = waLink(T.waGeneral); fab.target = "_blank"; fab.rel = "noopener";
+    fab.setAttribute("aria-label", "WhatsApp"); fab.innerHTML = WA_ICON;
+    if (!$(".product-page")) document.body.appendChild(fab);
+  }
+
+  async function loadProducts() {
+    const r = await fetch("data/products.json", { cache: "no-cache" });
+    return (await r.json()).map(enrich);
+  }
+
+  /* ---------- Page catalogue ---------- */
+  function card(p) {
+    return `
+      <a class="card" href="produit.html?ref=${encodeURIComponent(p.ref)}">
+        <div class="card-img">
+          <img src="${esc(p.image)}" alt="${esc(p.catLabel)} ${esc(p.ref)}" loading="lazy" width="360" height="324">
+          ${p.video ? '<span class="badge-video" aria-hidden="true">▶</span>' : ""}
+        </div>
+        <div class="card-body">
+          <span class="card-cat">${esc(p.catLabel)}</span>
+          <span class="card-ref">${esc(p.ref)}</span>
+          <span class="card-color">${esc(p.colorLabel)}</span>
+        </div>
+      </a>`;
+  }
+
+  async function catalogue() {
+    $("#eyebrow").textContent = T.eyebrow;
+    $("#hero-title").innerHTML = T.heroTitle;
+    $("#hero-text").textContent = T.heroText;
+    $("#wholesale").textContent = T.wholesale;
+    const search = $("#search"); search.placeholder = T.search;
+
+    const products = await loadProducts();
+    const cats = [...new Set(products.map(p => p.category))];
+    let active = params.get("cat") || "all";
+
+    const filters = $("#filters");
+    filters.innerHTML = [["all", T.all], ...cats.map(c => [c, T.cats[c] || c])]
+      .map(([k, l]) => `<button type="button" class="chip" data-cat="${k}">${l}</button>`).join("");
+    filters.addEventListener("click", e => {
+      const b = e.target.closest(".chip"); if (!b) return;
+      active = b.dataset.cat; render();
+    });
+    search.addEventListener("input", render);
+
+    function render() {
+      filters.querySelectorAll(".chip").forEach(b => b.classList.toggle("is-active", b.dataset.cat === active));
+      const q = search.value.trim().toLowerCase().replace(/\s+/g, "");
+      const list = products.filter(p =>
+        (active === "all" || p.category === active) &&
+        (!q || (p.ref + p.catLabel + p.colorLabel + p.color.fr).toLowerCase().replace(/\s+/g, "").includes(q)));
+      $("#count").textContent = T.models(list.length);
+      $("#grid").innerHTML = list.length ? list.map(card).join("") : `<p class="empty">${T.noResult}</p>`;
+    }
+    render();
+  }
+
+  /* ---------- Page produit ---------- */
+  function youtubeId(url) {
+    const m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
+    return m && m[1];
+  }
+
+  function mediaHtml(p) {
+    const img = esc(p.imageHd || p.image);
+    if (!p.video) {
+      return `<div class="media"><img src="${img}" alt="${esc(p.ref)}"><span class="media-note">${T.videoSoon}</span></div>`;
+    }
+    const yt = youtubeId(p.video);
+    if (yt) {
+      return `<div class="media media-yt" data-yt="${yt}"><img src="${img}" alt="${esc(p.ref)}">
+        <button class="play" type="button" aria-label="${T.playVideo}"><span>▶</span>${T.playVideo}</button></div>`;
+    }
+    return `<div class="media"><video src="${esc(p.video)}" poster="${img}" autoplay muted loop playsinline controls preload="metadata"></video></div>`;
+  }
+
+  async function product() {
+    const ref = params.get("ref");
+    const products = await loadProducts();
+    const p = products.find(x => x.ref.toLowerCase() === String(ref).toLowerCase());
+    const root = $("#product");
+    if (!p) {
+      root.innerHTML = `<p class="empty">${T.notFound}</p><a class="back" href="index.html">${T.back}</a>`;
+      return;
+    }
+    document.title = `${p.ref} – ${p.catLabel} | Maria Bag`;
+    const desc = (p.description && p.description[lang]) || T.desc(p.catLabel);
+    const order = waLink(T.waMsg(p, productUrl(p.ref)));
+
+    root.innerHTML = `
+      <a class="back" href="index.html">${T.back}</a>
+      <div class="product">
+        ${mediaHtml(p)}
+        <div class="info">
+          <span class="eyebrow">${esc(p.catLabel)}</span>
+          <h1 class="ref">${esc(p.ref)}</h1>
+          <p class="lead">${esc(desc)}</p>
+          <dl class="specs">
+            <div><dt>${T.reference}</dt><dd>${esc(p.ref)}</dd></div>
+            <div><dt>${T.category}</dt><dd>${esc(p.catLabel)}</dd></div>
+            <div><dt>${T.color}</dt><dd>${esc(p.colorLabel)}</dd></div>
+          </dl>
+          <p class="price">${T.price}</p>
+          <a class="btn-wa" href="${order}" target="_blank" rel="noopener">${WA_ICON}<span>${T.order}</span></a>
+          <p class="muted small">${T.custom}</p>
+          <p class="muted small">${T.wholesale}</p>
+        </div>
+      </div>
+      <section class="others">
+        <h2>${T.others}</h2>
+        <div class="grid grid-small">${products.filter(x => x.ref !== p.ref && x.category === p.category).concat(products.filter(x => x.category !== p.category)).slice(0, 4).map(card).join("")}</div>
+      </section>
+      <a class="btn-wa sticky-wa" href="${order}" target="_blank" rel="noopener">${WA_ICON}<span>${T.order}</span></a>`;
+
+    const yt = $(".media-yt");
+    if (yt) yt.addEventListener("click", () => {
+      yt.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt.dataset.yt}?autoplay=1&mute=1&loop=1&playlist=${yt.dataset.yt}&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(p.ref)}"></iframe>`;
+    }, { once: true });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- Démarrage ---------- */
+  shell();
+  const page = document.body.dataset.page;
+  if (page === "catalogue") catalogue();
+  if (page === "product") product();
+
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+})();

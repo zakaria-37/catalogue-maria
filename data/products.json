@@ -1,0 +1,14 @@
+[
+  { "ref": "MB-3131",  "category": "sac-a-dos", "color": { "fr": "Bleu et noir", "ar": "أزرق وأسود" }, "image": "images/produits/mb-3131-bleu-noir.webp",   "imageHd": "images/produits/mb-3131-bleu-noir-hd.webp",   "video": "", "featured": true },
+  { "ref": "MB-1032",  "category": "cartable",  "color": { "fr": "Noir",         "ar": "أسود" },        "image": "images/produits/mb-1032-noir.webp",        "imageHd": "images/produits/mb-1032-noir-hd.webp",        "video": "", "featured": true },
+  { "ref": "MB-023",   "category": "sac-a-dos", "color": { "fr": "Gris",         "ar": "رمادي" },       "image": "images/produits/mb-023-gris.webp",         "imageHd": "images/produits/mb-023-gris-hd.webp",         "video": "", "featured": true },
+  { "ref": "MB-335",   "category": "sacoche",   "color": { "fr": "Bleu foncé",   "ar": "أزرق داكن" },   "image": "images/produits/mb-335-bleu-fonce.webp",   "imageHd": "images/produits/mb-335-bleu-fonce-hd.webp",   "video": "", "featured": true },
+  { "ref": "MB-1016",  "category": "sac-a-dos", "color": { "fr": "Bleu foncé",   "ar": "أزرق داكن" },   "image": "images/produits/mb-1016-bleu-fonce.webp",  "imageHd": "images/produits/mb-1016-bleu-fonce-hd.webp",  "video": "" },
+  { "ref": "MB-1226",  "category": "sac-a-dos", "color": { "fr": "Bleu foncé",   "ar": "أزرق داكن" },   "image": "images/produits/mb-1226-bleu-fonce.webp",  "imageHd": "images/produits/mb-1226-bleu-fonce-hd.webp",  "video": "" },
+  { "ref": "MB-726",   "category": "sac-a-dos", "color": { "fr": "Noir",         "ar": "أسود" },        "image": "images/produits/mb-726-noir.webp",         "imageHd": "images/produits/mb-726-noir-hd.webp",         "video": "" },
+  { "ref": "MB-022",   "category": "sacoche",   "color": { "fr": "Bleu",         "ar": "أزرق" },        "image": "images/produits/mb-022-bleu.webp",         "imageHd": "images/produits/mb-022-bleu-hd.webp",         "video": "" },
+  { "ref": "MB-1033",  "category": "sacoche",   "color": { "fr": "Rouge",        "ar": "أحمر" },        "image": "images/produits/mb-1033-rouge.webp",       "imageHd": "images/produits/mb-1033-rouge-hd.webp",       "video": "" },
+  { "ref": "MB-335-1", "category": "sacoche",   "color": { "fr": "Bleu",         "ar": "أزرق" },        "image": "images/produits/mb-335-1-bleu.webp",       "imageHd": "images/produits/mb-335-1-bleu-hd.webp",       "video": "" },
+  { "ref": "MB-337",   "category": "sacoche",   "color": { "fr": "Beige",        "ar": "بيج" },         "image": "images/produits/mb-337-beige.webp",        "imageHd": "images/produits/mb-337-beige-hd.webp",        "video": "" },
+  { "ref": "MB-5957",  "category": "sacoche",   "color": { "fr": "Bleu",         "ar": "أزرق" },        "image": "images/produits/mb-5957-bleu.webp",        "imageHd": "images/produits/mb-5957-bleu-hd.webp",        "video": "" }
+]

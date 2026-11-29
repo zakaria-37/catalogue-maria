@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>QR codes à imprimer – Maria Bag</title>
+  <style>
+    body { font-family: "Helvetica Neue", Arial, sans-serif; margin: 24px; color: #0a0a0a; }
+    .bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    button { background: #0a0a0a; color: #fff; border: 0; border-radius: 999px; padding: 10px 22px; font-size: 1rem; cursor: pointer; }
+    .main { border: 2px solid #0a0a0a; border-radius: 16px; padding: 24px; display: flex; gap: 24px; align-items: center; margin-bottom: 24px; break-inside: avoid; }
+    .main img.qr { width: 220px; height: 220px; }
+    .main h2 { font-size: 2rem; margin: 0 0 8px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .tag { border: 1px solid #ccc; border-radius: 12px; padding: 14px; text-align: center; break-inside: avoid; }
+    .tag img.qr { width: 140px; height: 140px; margin: 0 auto 8px; display: block; }
+    .tag .logo, .main .logo { height: 26px; margin: 0 auto 8px; display: block; }
+    .tag strong { display: block; font-size: 1.2rem; }
+    .tag span { font-size: .8rem; color: #555; }
+    @media print { .bar { display: none; } body { margin: 8mm; } }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <p>Page d’impression : un QR code général pour le stand, puis une étiquette par produit.</p>
+    <button onclick="print()">Imprimer</button>
+  </div>
+  <div class="main">
+    <img class="qr" id="qr-main" alt="QR catalogue">
+    <div>
+      <img class="logo" src="images/logo.svg" alt="Maria Bag" style="margin:0 0 12px">
+      <h2>Scannez notre catalogue<br><span dir="rtl">امسح الكود لمشاهدة الكتالوج</span></h2>
+      <p>Vidéos des modèles · Commande sur WhatsApp · Vente en gros</p>
+    </div>
+  </div>
+  <div class="grid" id="tags"></div>
+  <script src="assets/js/config.js"></script>
+  <script>
+    // Les QR codes sont générés par api.qrserver.com : une connexion Internet est nécessaire pour imprimer.
+    const qr = (url, size) => `https://api.qrserver.com/v1/create-qr-code/?size=${size}x${size}&margin=0&data=${encodeURIComponent(url)}`;
+    document.getElementById("qr-main").src = qr(CONFIG.siteUrl + "/", 440);
+    const cat = { "sac-a-dos": "Sac à dos", "cartable": "Cartable", "sacoche": "Sacoche" };
+    fetch("data/products.json").then(r => r.json()).then(list => {
+      document.getElementById("tags").innerHTML = list.map(p => `
+        <div class="tag">
+          <img class="logo" src="images/logo.svg" alt="">
+          <img class="qr" src="${qr(CONFIG.siteUrl + "/produit.html?ref=" + encodeURIComponent(p.ref), 280)}" alt="QR ${p.ref}">
+          <strong>${p.ref}</strong>
+          <span>${cat[p.category] || p.category} · ${p.color.fr}</span>
+        </div>`).join("");
+    });
+  </script>
+</body>
+</html>
