@@ -1,14 +1,2089 @@
 [
-  { "ref": "MB-3131",  "category": "sac-a-dos", "color": { "fr": "Bleu et noir", "ar": "أزرق وأسود" }, "image": "images/produits/mb-3131-bleu-noir.webp",   "imageHd": "images/produits/mb-3131-bleu-noir-hd.webp",   "video": "", "featured": true },
-  { "ref": "MB-1032",  "category": "cartable",  "color": { "fr": "Noir",         "ar": "أسود" },        "image": "images/produits/mb-1032-noir.webp",        "imageHd": "images/produits/mb-1032-noir-hd.webp",        "video": "", "featured": true },
-  { "ref": "MB-023",   "category": "sac-a-dos", "color": { "fr": "Gris",         "ar": "رمادي" },       "image": "images/produits/mb-023-gris.webp",         "imageHd": "images/produits/mb-023-gris-hd.webp",         "video": "", "featured": true },
-  { "ref": "MB-335",   "category": "sacoche",   "color": { "fr": "Bleu foncé",   "ar": "أزرق داكن" },   "image": "images/produits/mb-335-bleu-fonce.webp",   "imageHd": "images/produits/mb-335-bleu-fonce-hd.webp",   "video": "", "featured": true },
-  { "ref": "MB-1016",  "category": "sac-a-dos", "color": { "fr": "Bleu foncé",   "ar": "أزرق داكن" },   "image": "images/produits/mb-1016-bleu-fonce.webp",  "imageHd": "images/produits/mb-1016-bleu-fonce-hd.webp",  "video": "" },
-  { "ref": "MB-1226",  "category": "sac-a-dos", "color": { "fr": "Bleu foncé",   "ar": "أزرق داكن" },   "image": "images/produits/mb-1226-bleu-fonce.webp",  "imageHd": "images/produits/mb-1226-bleu-fonce-hd.webp",  "video": "" },
-  { "ref": "MB-726",   "category": "sac-a-dos", "color": { "fr": "Noir",         "ar": "أسود" },        "image": "images/produits/mb-726-noir.webp",         "imageHd": "images/produits/mb-726-noir-hd.webp",         "video": "" },
-  { "ref": "MB-022",   "category": "sacoche",   "color": { "fr": "Bleu",         "ar": "أزرق" },        "image": "images/produits/mb-022-bleu.webp",         "imageHd": "images/produits/mb-022-bleu-hd.webp",         "video": "" },
-  { "ref": "MB-1033",  "category": "sacoche",   "color": { "fr": "Rouge",        "ar": "أحمر" },        "image": "images/produits/mb-1033-rouge.webp",       "imageHd": "images/produits/mb-1033-rouge-hd.webp",       "video": "" },
-  { "ref": "MB-335-1", "category": "sacoche",   "color": { "fr": "Bleu",         "ar": "أزرق" },        "image": "images/produits/mb-335-1-bleu.webp",       "imageHd": "images/produits/mb-335-1-bleu-hd.webp",       "video": "" },
-  { "ref": "MB-337",   "category": "sacoche",   "color": { "fr": "Beige",        "ar": "بيج" },         "image": "images/produits/mb-337-beige.webp",        "imageHd": "images/produits/mb-337-beige-hd.webp",        "video": "" },
-  { "ref": "MB-5957",  "category": "sacoche",   "color": { "fr": "Bleu",         "ar": "أزرق" },        "image": "images/produits/mb-5957-bleu.webp",        "imageHd": "images/produits/mb-5957-bleu-hd.webp",        "video": "" }
+ {
+  "id": "mb-0626",
+  "ref": "MB-0626",
+  "model": 1,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos noir – grand logo",
+   "ar": "حقيبة ظهر بشعار كبير"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1500
+  ],
+  "image": "images/produits/mb-0626.webp",
+  "imageHd": "images/produits/mb-0626-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-335",
+  "ref": "MB-335",
+  "model": 2,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1400
+  ],
+  "image": "images/produits/mb-335.webp",
+  "imageHd": "images/produits/mb-335-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-324",
+  "ref": "MB-324",
+  "model": 3,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos PC",
+   "ar": "حقيبة ظهر للحاسوب"
+  },
+  "color": {
+   "fr": "Noir / liseré bordeaux",
+   "ar": "أسود / حواف عنابية"
+  },
+  "price": [
+   2000
+  ],
+  "image": "images/produits/mb-324.webp",
+  "imageHd": "images/produits/mb-324-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-726-pm",
+  "ref": "MB-726 PM",
+  "model": 4,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos petit modèle",
+   "ar": "حقيبة ظهر حجم صغير"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1500
+  ],
+  "image": "images/produits/mb-726-pm.webp",
+  "imageHd": "images/produits/mb-726-pm-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-3131",
+  "ref": "MB-3131",
+  "model": 5,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos PC",
+   "ar": "حقيبة ظهر للحاسوب"
+  },
+  "color": {
+   "fr": "Gris / noir",
+   "ar": "رمادي / أسود"
+  },
+  "price": [
+   2000
+  ],
+  "image": "images/produits/mb-3131.webp",
+  "imageHd": "images/produits/mb-3131-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-5957",
+  "ref": "MB-5957",
+  "model": 6,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Bleu chiné",
+   "ar": "أزرق مبرقش"
+  },
+  "price": [
+   950
+  ],
+  "image": "images/produits/mb-5957.webp",
+  "imageHd": "images/produits/mb-5957-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1017",
+  "ref": "MB-1017",
+  "model": 7,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Bordeaux",
+   "ar": "عنابي"
+  },
+  "price": [
+   2000
+  ],
+  "image": "images/produits/mb-1017.webp",
+  "imageHd": "images/produits/mb-1017-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1226",
+  "ref": "MB-1226",
+  "model": 8,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos PC",
+   "ar": "حقيبة ظهر للحاسوب"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   2000
+  ],
+  "image": "images/produits/mb-1226.webp",
+  "imageHd": "images/produits/mb-1226-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-234",
+  "ref": "MB-234",
+  "model": 9,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos PC",
+   "ar": "حقيبة ظهر للحاسوب"
+  },
+  "color": {
+   "fr": "Bordeaux",
+   "ar": "عنابي"
+  },
+  "price": [
+   2000
+  ],
+  "image": "images/produits/mb-234.webp",
+  "imageHd": "images/produits/mb-234-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1229",
+  "ref": "MB-1229",
+  "model": 10,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos – cabas",
+   "ar": "حقيبة ظهر كاباس"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1500
+  ],
+  "image": "images/produits/mb-1229.webp",
+  "imageHd": "images/produits/mb-1229-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2024-gm",
+  "ref": "MB-2024 GM",
+  "model": 11,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas classique grand modèle",
+   "ar": "حقيبة تسوق (كاباس) كلاسيكية حجم كبير"
+  },
+  "color": {
+   "fr": "Gris / rose",
+   "ar": "رمادي / وردي"
+  },
+  "price": [
+   1700
+  ],
+  "image": "images/produits/mb-2024-gm.webp",
+  "imageHd": "images/produits/mb-2024-gm-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2024-pm",
+  "ref": "MB-2024 PM",
+  "model": 12,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas classique petit modèle",
+   "ar": "حقيبة تسوق (كاباس) كلاسيكية حجم صغير"
+  },
+  "color": {
+   "fr": "Gris foncé / bordeaux",
+   "ar": "رمادي داكن / عنابي"
+  },
+  "price": [
+   1500
+  ],
+  "image": "images/produits/mb-2024-pm.webp",
+  "imageHd": "images/produits/mb-2024-pm-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2024-mm",
+  "ref": "MB-2024 MM",
+  "model": 13,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas classique moyen modèle",
+   "ar": "حقيبة تسوق (كاباس) كلاسيكية حجم متوسط"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1600
+  ],
+  "image": "images/produits/mb-2024-mm.webp",
+  "imageHd": "images/produits/mb-2024-mm-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1228",
+  "ref": "MB-1228",
+  "model": 14,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1700
+  ],
+  "image": "images/produits/mb-1228.webp",
+  "imageHd": "images/produits/mb-1228-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-726-gm",
+  "ref": "MB-726 GM",
+  "model": 15,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos grand modèle",
+   "ar": "حقيبة ظهر حجم كبير"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1800
+  ],
+  "image": "images/produits/mb-726-gm.webp",
+  "imageHd": "images/produits/mb-726-gm-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1224",
+  "ref": "MB-1224",
+  "model": 16,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos voyage",
+   "ar": "حقيبة ظهر للسفر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1800
+  ],
+  "image": "images/produits/mb-1224.webp",
+  "imageHd": "images/produits/mb-1224-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1224-1",
+  "ref": "MB-1224-1",
+  "model": 17,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos poche avant zippée",
+   "ar": "حقيبة ظهر بجيب أمامي بسحاب"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1800
+  ],
+  "image": "images/produits/mb-1224-1.webp",
+  "imageHd": "images/produits/mb-1224-1-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-018",
+  "ref": "MB-018",
+  "model": 18,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-018.webp",
+  "imageHd": "images/produits/mb-018-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-019",
+  "ref": "MB-019",
+  "model": 19,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Rose",
+   "ar": "وردي"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-019.webp",
+  "imageHd": "images/produits/mb-019-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-020",
+  "ref": "MB-020",
+  "model": 20,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-020.webp",
+  "imageHd": "images/produits/mb-020-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-021",
+  "ref": "MB-021",
+  "model": 21,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Camel",
+   "ar": "جملي"
+  },
+  "price": [
+   400
+  ],
+  "image": "images/produits/mb-021.webp",
+  "imageHd": "images/produits/mb-021-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-022",
+  "ref": "MB-022",
+  "model": 22,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   700
+  ],
+  "image": "images/produits/mb-022.webp",
+  "imageHd": "images/produits/mb-022-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-023",
+  "ref": "MB-023",
+  "model": 23,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Bleu marine / Camel",
+   "ar": "أزرق داكن / جملي"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-023.webp",
+  "imageHd": "images/produits/mb-023-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-024",
+  "ref": "MB-024",
+  "model": 24,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Blanc / Écru",
+   "ar": "أبيض / كريمي"
+  },
+  "price": [
+   700
+  ],
+  "image": "images/produits/mb-024.webp",
+  "imageHd": "images/produits/mb-024-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-025",
+  "ref": "MB-025",
+  "model": 25,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Bordeaux",
+   "ar": "عنابي"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-025.webp",
+  "imageHd": "images/produits/mb-025-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-026",
+  "ref": "MB-026",
+  "model": 26,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-026.webp",
+  "imageHd": "images/produits/mb-026-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-027",
+  "ref": "MB-027",
+  "model": 27,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Beige / Marron",
+   "ar": "بيج / بني"
+  },
+  "price": [
+   400
+  ],
+  "image": "images/produits/mb-027.webp",
+  "imageHd": "images/produits/mb-027-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-g515",
+  "ref": "MB-G515",
+  "model": 28,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 5 pièces",
+   "ar": "حقيبة أدوات الزينة 5 قطع"
+  },
+  "color": {
+   "fr": "Rose imprimé",
+   "ar": "وردي مطبوع"
+  },
+  "price": [
+   1600
+  ],
+  "image": "images/produits/mb-g515.webp",
+  "imageHd": "images/produits/mb-g515-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-029",
+  "ref": "MB-029",
+  "model": 29,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette transparente",
+   "ar": "حقيبة أدوات الزينة شفافة"
+  },
+  "color": {
+   "fr": "Damier marron",
+   "ar": "مربعات بنية"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-029.webp",
+  "imageHd": "images/produits/mb-029-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-393",
+  "ref": "MB-393",
+  "model": 30,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 4 pièces",
+   "ar": "حقيبة أدوات الزينة 4 قطع"
+  },
+  "color": {
+   "fr": "Rose / blanc",
+   "ar": "وردي / أبيض"
+  },
+  "price": [
+   1100
+  ],
+  "image": "images/produits/mb-393.webp",
+  "imageHd": "images/produits/mb-393-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-031",
+  "ref": "MB-031",
+  "model": 31,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Doré",
+   "ar": "ذهبي"
+  },
+  "price": [
+   300
+  ],
+  "image": "images/produits/mb-031.webp",
+  "imageHd": "images/produits/mb-031-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-01",
+  "ref": "MB-01",
+  "model": 33,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme",
+   "ar": "حقيبة حافظة للحرارة"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-01.webp",
+  "imageHd": "images/produits/mb-01-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-02",
+  "ref": "MB-02",
+  "model": 34,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme",
+   "ar": "حقيبة حافظة للحرارة"
+  },
+  "color": {
+   "fr": "Vert fluo",
+   "ar": "أخضر فسفوري"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-02.webp",
+  "imageHd": "images/produits/mb-02-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-035",
+  "ref": "MB-035",
+  "model": 35,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-035.webp",
+  "imageHd": "images/produits/mb-035-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-341-2",
+  "ref": "MB-341_2",
+  "model": 36,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 5 pièces",
+   "ar": "حقيبة أدوات الزينة 5 قطع"
+  },
+  "color": {
+   "fr": "Rose imprimé fleuri",
+   "ar": "وردي بنقوش زهرية"
+  },
+  "price": [
+   1300
+  ],
+  "image": "images/produits/mb-341-2.webp",
+  "imageHd": "images/produits/mb-341-2-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-398",
+  "ref": "MB-398",
+  "model": 37,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 4 pièces",
+   "ar": "حقيبة أدوات الزينة 4 قطع"
+  },
+  "color": {
+   "fr": "Rose imprimé floral",
+   "ar": "وردي بنقوش زهرية"
+  },
+  "price": [
+   1500
+  ],
+  "image": "images/produits/mb-398.webp",
+  "imageHd": "images/produits/mb-398-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-g514",
+  "ref": "MB-G514",
+  "model": 38,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Rose transparent",
+   "ar": "وردي شفاف"
+  },
+  "price": [
+   650
+  ],
+  "image": "images/produits/mb-g514.webp",
+  "imageHd": "images/produits/mb-g514-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-g518",
+  "ref": "MB-G518",
+  "model": 39,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 4 pièces",
+   "ar": "حقيبة أدوات الزينة 4 قطع"
+  },
+  "color": {
+   "fr": "Bordeaux imprimé",
+   "ar": "عنابي مطبوع"
+  },
+  "price": [
+   1100
+  ],
+  "image": "images/produits/mb-g518.webp",
+  "imageHd": "images/produits/mb-g518-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-380",
+  "ref": "MB-380",
+  "model": 40,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 3 pièces",
+   "ar": "حقيبة أدوات الزينة 3 قطع"
+  },
+  "color": {
+   "fr": "Blanc multicolore",
+   "ar": "أبيض متعدد الألوان"
+  },
+  "price": [
+   1200
+  ],
+  "image": "images/produits/mb-380.webp",
+  "imageHd": "images/produits/mb-380-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-041",
+  "ref": "MB-041",
+  "model": 41,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Rose transparent (motif chat)",
+   "ar": "وردي شفاف (رسمة قطة)"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-041.webp",
+  "imageHd": "images/produits/mb-041-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-379",
+  "ref": "MB-379",
+  "model": 42,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 2 pièces",
+   "ar": "حقيبة أدوات الزينة 2 قطع"
+  },
+  "color": {
+   "fr": "Rayé rose / blanc",
+   "ar": "مخطط وردي / أبيض"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-379.webp",
+  "imageHd": "images/produits/mb-379-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-7053",
+  "ref": "MB-7053",
+  "model": 43,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Rayé noir / blanc",
+   "ar": "مخطط أسود / أبيض"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-7053.webp",
+  "imageHd": "images/produits/mb-7053-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2043",
+  "ref": "MB-2043",
+  "model": 44,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas femme 2 pièces",
+   "ar": "حقيبة تسوق (كاباس) 2 قطع للنساء"
+  },
+  "color": {
+   "fr": "Rayé rose",
+   "ar": "مخطط وردي"
+  },
+  "price": [
+   1400
+  ],
+  "image": "images/produits/mb-2043.webp",
+  "imageHd": "images/produits/mb-2043-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2042",
+  "ref": "MB-2042",
+  "model": 45,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas femme",
+   "ar": "حقيبة تسوق (كاباس) للنساء"
+  },
+  "color": {
+   "fr": "Rayé rose / blanc",
+   "ar": "مخطط وردي / أبيض"
+  },
+  "price": [
+   1400
+  ],
+  "image": "images/produits/mb-2042.webp",
+  "imageHd": "images/produits/mb-2042-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1018",
+  "ref": "MB-1018",
+  "model": 46,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Beige",
+   "ar": "بيج"
+  },
+  "price": [
+   2200
+  ],
+  "image": "images/produits/mb-1018.webp",
+  "imageHd": "images/produits/mb-1018-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-391",
+  "ref": "MB-391",
+  "model": 47,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette homme",
+   "ar": "حقيبة أدوات الزينة للرجال"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-391.webp",
+  "imageHd": "images/produits/mb-391-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-322-1",
+  "ref": "MB-322_1",
+  "model": 48,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette homme",
+   "ar": "حقيبة أدوات الزينة للرجال"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   350
+  ],
+  "image": "images/produits/mb-322-1.webp",
+  "imageHd": "images/produits/mb-322-1-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-392",
+  "ref": "MB-392",
+  "model": 49,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette homme",
+   "ar": "حقيبة أدوات الزينة للرجال"
+  },
+  "color": {
+   "fr": "Multicolore (bleu marine / noir / gris)",
+   "ar": "متعدد الألوان (أزرق داكن / أسود / رمادي)"
+  },
+  "price": [
+   500
+  ],
+  "image": "images/produits/mb-392.webp",
+  "imageHd": "images/produits/mb-392-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-332-1-b",
+  "ref": "MB-332-1 B",
+  "model": 50,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   300
+  ],
+  "image": "images/produits/mb-332-1-b.webp",
+  "imageHd": "images/produits/mb-332-1-b-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-392-b",
+  "ref": "MB-392 B",
+  "model": 51,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   400
+  ],
+  "image": "images/produits/mb-392-b.webp",
+  "imageHd": "images/produits/mb-392-b-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-052-l2",
+  "ref": "MB-052-L2",
+  "model": 52,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 2 pièces",
+   "ar": "حقيبة أدوات الزينة 2 قطع"
+  },
+  "color": {
+   "fr": "Rose poudré (vernis)",
+   "ar": "وردي فاتح (لامع)"
+  },
+  "price": [
+   120,
+   170
+  ],
+  "image": "images/produits/mb-052-l2.webp",
+  "imageHd": "images/produits/mb-052-l2-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-053-l3",
+  "ref": "MB-053-L3",
+  "model": 53,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 3 pièces",
+   "ar": "حقيبة أدوات الزينة 3 قطع"
+  },
+  "color": {
+   "fr": "Camel / Marron",
+   "ar": "جملي / بني"
+  },
+  "price": [
+   120,
+   170,
+   220
+  ],
+  "image": "images/produits/mb-053-l3.webp",
+  "imageHd": "images/produits/mb-053-l3-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2504",
+  "ref": "MB-2504",
+  "model": 54,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   750
+  ],
+  "image": "images/produits/mb-2504.webp",
+  "imageHd": "images/produits/mb-2504-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2034",
+  "ref": "MB-2034",
+  "model": 55,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1200
+  ],
+  "image": "images/produits/mb-2034.webp",
+  "imageHd": "images/produits/mb-2034-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2455",
+  "ref": "MB-2455",
+  "model": 56,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1200
+  ],
+  "image": "images/produits/mb-2455.webp",
+  "imageHd": "images/produits/mb-2455-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2467",
+  "ref": "MB-2467",
+  "model": 57,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   750
+  ],
+  "image": "images/produits/mb-2467.webp",
+  "imageHd": "images/produits/mb-2467-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2021",
+  "ref": "MB-2021",
+  "model": 58,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1200
+  ],
+  "image": "images/produits/mb-2021.webp",
+  "imageHd": "images/produits/mb-2021-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1230",
+  "ref": "MB-1230",
+  "model": 59,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Bleu chiné",
+   "ar": "أزرق مبرقش"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-1230.webp",
+  "imageHd": "images/produits/mb-1230-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-391-b",
+  "ref": "MB-391 B",
+  "model": 60,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   500
+  ],
+  "image": "images/produits/mb-391-b.webp",
+  "imageHd": "images/produits/mb-391-b-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-392-n",
+  "ref": "MB-392 N",
+  "model": 61,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   350
+  ],
+  "image": "images/produits/mb-392-n.webp",
+  "imageHd": "images/produits/mb-392-n-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-332-n",
+  "ref": "MB-332 N",
+  "model": 62,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   250
+  ],
+  "image": "images/produits/mb-332-n.webp",
+  "imageHd": "images/produits/mb-332-n-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-391-n",
+  "ref": "MB-391 N",
+  "model": 63,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   350
+  ],
+  "image": "images/produits/mb-391-n.webp",
+  "imageHd": "images/produits/mb-391-n-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-064",
+  "ref": "MB-064",
+  "model": 64,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage",
+   "ar": "حقيبة سفر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   2200
+  ],
+  "image": "images/produits/mb-064.webp",
+  "imageHd": "images/produits/mb-064-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2033",
+  "ref": "MB-2033",
+  "model": 65,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1300
+  ],
+  "image": "images/produits/mb-2033.webp",
+  "imageHd": "images/produits/mb-2033-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2029",
+  "ref": "MB-2029",
+  "model": 66,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [],
+  "image": "images/produits/mb-2029.webp",
+  "imageHd": "images/produits/mb-2029-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-329",
+  "ref": "MB-329",
+  "model": 67,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas classique",
+   "ar": "حقيبة تسوق (كاباس) كلاسيكية"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1100
+  ],
+  "image": "images/produits/mb-329.webp",
+  "imageHd": "images/produits/mb-329-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2020-1",
+  "ref": "MB-2020_1",
+  "model": 68,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas classique",
+   "ar": "حقيبة تسوق (كاباس) كلاسيكية"
+  },
+  "color": {
+   "fr": "Gris foncé",
+   "ar": "رمادي داكن"
+  },
+  "price": [],
+  "image": "images/produits/mb-2020-1.webp",
+  "imageHd": "images/produits/mb-2020-1-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-069",
+  "ref": "MB-069",
+  "model": 69,
+  "category": "secours",
+  "name": {
+   "fr": "Sac de premiers secours",
+   "ar": "حقيبة إسعافات أولية"
+  },
+  "color": {
+   "fr": "Bleu marine / rouge",
+   "ar": "أزرق داكن / أحمر"
+  },
+  "price": [
+   3500
+  ],
+  "image": "images/produits/mb-069.webp",
+  "imageHd": "images/produits/mb-069-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-070",
+  "ref": "MB-070",
+  "model": 70,
+  "category": "secours",
+  "name": {
+   "fr": "Sac de premiers secours",
+   "ar": "حقيبة إسعافات أولية"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   4200
+  ],
+  "image": "images/produits/mb-070.webp",
+  "imageHd": "images/produits/mb-070-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-335-m71",
+  "ref": "MB-335",
+  "model": 71,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Marron foncé",
+   "ar": "بني داكن"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-335-m71.webp",
+  "imageHd": "images/produits/mb-335-m71-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1033",
+  "ref": "MB-1033",
+  "model": 72,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1400
+  ],
+  "image": "images/produits/mb-1033.webp",
+  "imageHd": "images/produits/mb-1033-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-629",
+  "ref": "MB-629",
+  "model": 73,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas femme extensible",
+   "ar": "حقيبة تسوق (كاباس) للنساء قابلة للتوسيع"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1200
+  ],
+  "image": "images/produits/mb-629.webp",
+  "imageHd": "images/produits/mb-629-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-074",
+  "ref": "MB-074",
+  "model": 74,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme",
+   "ar": "حقيبة حافظة للحرارة"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-074.webp",
+  "imageHd": "images/produits/mb-074-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-075",
+  "ref": "MB-075",
+  "model": 75,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme",
+   "ar": "حقيبة حافظة للحرارة"
+  },
+  "color": {
+   "fr": "Vert fluo",
+   "ar": "أخضر فسفوري"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-075.webp",
+  "imageHd": "images/produits/mb-075-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-076",
+  "ref": "MB-076",
+  "model": 76,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme",
+   "ar": "حقيبة حافظة للحرارة"
+  },
+  "color": {
+   "fr": "Vert fluo",
+   "ar": "أخضر فسفوري"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-076.webp",
+  "imageHd": "images/produits/mb-076-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-077",
+  "ref": "MB-077",
+  "model": 77,
+  "category": "sacoche",
+  "name": {
+   "fr": "Sacoche bandoulière",
+   "ar": "حقيبة كتف"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-077.webp",
+  "imageHd": "images/produits/mb-077-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-078",
+  "ref": "MB-078",
+  "model": 78,
+  "category": "secours",
+  "name": {
+   "fr": "Trousse de premiers secours",
+   "ar": "حقيبة إسعافات أولية"
+  },
+  "color": {
+   "fr": "Bleu pétrole",
+   "ar": "أزرق بترولي"
+  },
+  "price": [],
+  "image": "images/produits/mb-078.webp",
+  "imageHd": "images/produits/mb-078-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2468",
+  "ref": "MB-2468",
+  "model": 79,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [],
+  "image": "images/produits/mb-2468.webp",
+  "imageHd": "images/produits/mb-2468-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-2041",
+  "ref": "MB-2041",
+  "model": 80,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas femme",
+   "ar": "حقيبة تسوق (كاباس) للنساء"
+  },
+  "color": {
+   "fr": "Rose / blanc",
+   "ar": "وردي / أبيض"
+  },
+  "price": [
+   1300
+  ],
+  "image": "images/produits/mb-2041.webp",
+  "imageHd": "images/produits/mb-2041-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-345-1",
+  "ref": "MB-345_1",
+  "model": 81,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette 5 pièces",
+   "ar": "حقيبة أدوات الزينة 5 قطع"
+  },
+  "color": {
+   "fr": "Rose / blanc",
+   "ar": "وردي / أبيض"
+  },
+  "price": [
+   1300
+  ],
+  "image": "images/produits/mb-345-1.webp",
+  "imageHd": "images/produits/mb-345-1-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-337",
+  "ref": "MB-337",
+  "model": 82,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable PC",
+   "ar": "محفظة للحاسوب"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-337.webp",
+  "imageHd": "images/produits/mb-337-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-378",
+  "ref": "MB-378",
+  "model": 83,
+  "category": "trousse",
+  "name": {
+   "fr": "Sac de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Rose / blanc",
+   "ar": "وردي / أبيض"
+  },
+  "price": [
+   650
+  ],
+  "image": "images/produits/mb-378.webp",
+  "imageHd": "images/produits/mb-378-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-084",
+  "ref": "MB-084",
+  "model": 84,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Camel",
+   "ar": "جملي"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-084.webp",
+  "imageHd": "images/produits/mb-084-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-085",
+  "ref": "MB-085",
+  "model": 85,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Bordeaux",
+   "ar": "عنابي"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-085.webp",
+  "imageHd": "images/produits/mb-085-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-086",
+  "ref": "MB-086",
+  "model": 86,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-086.webp",
+  "imageHd": "images/produits/mb-086-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-087",
+  "ref": "MB-087",
+  "model": 87,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Gris foncé",
+   "ar": "رمادي داكن"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-087.webp",
+  "imageHd": "images/produits/mb-087-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-088",
+  "ref": "MB-088",
+  "model": 88,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-088.webp",
+  "imageHd": "images/produits/mb-088-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-089",
+  "ref": "MB-089",
+  "model": 89,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Beige / noir",
+   "ar": "بيج / أسود"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-089.webp",
+  "imageHd": "images/produits/mb-089-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-090",
+  "ref": "MB-090",
+  "model": 90,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Écru",
+   "ar": "كريمي"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-090.webp",
+  "imageHd": "images/produits/mb-090-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-091",
+  "ref": "MB-091",
+  "model": 91,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Bordeaux / beige",
+   "ar": "عنابي / بيج"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-091.webp",
+  "imageHd": "images/produits/mb-091-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-092",
+  "ref": "MB-092",
+  "model": 92,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   780
+  ],
+  "image": "images/produits/mb-092.webp",
+  "imageHd": "images/produits/mb-092-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-093",
+  "ref": "MB-093",
+  "model": 93,
+  "category": "cabas",
+  "name": {
+   "fr": "Tote bag",
+   "ar": "حقيبة تسوق (كاباس)"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   900
+  ],
+  "image": "images/produits/mb-093.webp",
+  "imageHd": "images/produits/mb-093-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-094",
+  "ref": "MB-094",
+  "model": 94,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas",
+   "ar": "حقيبة تسوق (كاباس)"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   900
+  ],
+  "image": "images/produits/mb-094.webp",
+  "imageHd": "images/produits/mb-094-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-095",
+  "ref": "MB-095",
+  "model": 95,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas",
+   "ar": "حقيبة تسوق (كاباس)"
+  },
+  "color": {
+   "fr": "Beige",
+   "ar": "بيج"
+  },
+  "price": [],
+  "image": "images/produits/mb-095.webp",
+  "imageHd": "images/produits/mb-095-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-096",
+  "ref": "MB-096",
+  "model": 96,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   750
+  ],
+  "image": "images/produits/mb-096.webp",
+  "imageHd": "images/produits/mb-096-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-097",
+  "ref": "MB-097",
+  "model": 97,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas",
+   "ar": "حقيبة تسوق (كاباس)"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-097.webp",
+  "imageHd": "images/produits/mb-097-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-098",
+  "ref": "MB-098",
+  "model": 98,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   900
+  ],
+  "image": "images/produits/mb-098.webp",
+  "imageHd": "images/produits/mb-098-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-099",
+  "ref": "MB-099",
+  "model": 99,
+  "category": "cabas",
+  "name": {
+   "fr": "Cabas",
+   "ar": "حقيبة تسوق (كاباس)"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-099.webp",
+  "imageHd": "images/produits/mb-099-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-100",
+  "ref": "MB-100",
+  "model": 100,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   800
+  ],
+  "image": "images/produits/mb-100.webp",
+  "imageHd": "images/produits/mb-100-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-101",
+  "ref": "MB-101",
+  "model": 101,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   800
+  ],
+  "image": "images/produits/mb-101.webp",
+  "imageHd": "images/produits/mb-101-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-102",
+  "ref": "MB-102",
+  "model": 102,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   800
+  ],
+  "image": "images/produits/mb-102.webp",
+  "imageHd": "images/produits/mb-102-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-103",
+  "ref": "MB-103",
+  "model": 103,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   800
+  ],
+  "image": "images/produits/mb-103.webp",
+  "imageHd": "images/produits/mb-103-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1032",
+  "ref": "MB-1032",
+  "model": 999,
+  "category": "cartable",
+  "name": {
+   "fr": "Cartable",
+   "ar": "محفظة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [],
+  "image": "images/produits/mb-1032.webp",
+  "imageHd": "images/produits/mb-1032-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-1016",
+  "ref": "MB-1016",
+  "model": 999,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Bleu foncé",
+   "ar": "أزرق داكن"
+  },
+  "price": [],
+  "image": "images/produits/mb-1016.webp",
+  "imageHd": "images/produits/mb-1016-hd.webp",
+  "video": ""
+ },
+ {
+  "id": "mb-335-1",
+  "ref": "MB-335-1",
+  "model": 999,
+  "category": "sacoche",
+  "name": {
+   "fr": "Sacoche",
+   "ar": "حقيبة كتف"
+  },
+  "color": {
+   "fr": "Bleu",
+   "ar": "أزرق"
+  },
+  "price": [],
+  "image": "images/produits/mb-335-1.webp",
+  "imageHd": "images/produits/mb-335-1-hd.webp",
+  "video": ""
+ }
 ]

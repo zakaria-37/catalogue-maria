@@ -14,8 +14,16 @@
   const $ = (s, el = document) => el.querySelector(s);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const waLink = text => `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(text)}`;
-  const productUrl = ref => `${C.siteUrl}/produit.html?ref=${encodeURIComponent(ref)}`;
-  const enrich = p => ({ ...p, catLabel: T.cat[p.category] || p.category, colorLabel: p.color[lang] || p.color.fr });
+  const productUrl = p => `${C.siteUrl}/produit.html?id=${encodeURIComponent(p.id)}`;
+  const fmt = n => n.toLocaleString("fr-FR").replace(/ |\s/g, " ");
+  const priceText = p => (p.price && p.price.length) ? p.price.map(fmt).join(" / ") + " " + T.currency : "";
+  const enrich = p => ({
+    ...p,
+    catLabel: T.cat[p.category] || p.category,
+    nameLabel: (p.name && (p.name[lang] || p.name.fr)) || T.cat[p.category] || p.category,
+    colorLabel: p.color[lang] || p.color.fr,
+    priceLabel: priceText(p)
+  });
 
   const WA_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.3z"/></svg>';
 
@@ -55,15 +63,16 @@
   /* ---------- Page catalogue ---------- */
   function card(p) {
     return `
-      <a class="card" href="produit.html?ref=${encodeURIComponent(p.ref)}">
+      <a class="card" href="produit.html?id=${encodeURIComponent(p.id)}">
         <div class="card-img">
-          <img src="${esc(p.image)}" alt="${esc(p.catLabel)} ${esc(p.ref)}" loading="lazy" width="360" height="324">
+          <img src="${esc(p.image)}" alt="${esc(p.nameLabel)} ${esc(p.ref)}" loading="lazy" width="420" height="420">
           ${p.video ? '<span class="badge-video" aria-hidden="true">▶</span>' : ""}
         </div>
         <div class="card-body">
-          <span class="card-cat">${esc(p.catLabel)}</span>
+          <span class="card-cat">${esc(p.nameLabel)}</span>
           <span class="card-ref">${esc(p.ref)}</span>
           <span class="card-color">${esc(p.colorLabel)}</span>
+          <span class="card-price">${p.priceLabel ? esc(p.priceLabel) : T.price}</span>
         </div>
       </a>`;
   }
@@ -76,7 +85,8 @@
     const search = $("#search"); search.placeholder = T.search;
 
     const products = await loadProducts();
-    const cats = [...new Set(products.map(p => p.category))];
+    const present = new Set(products.map(p => p.category));
+    const cats = [...(C.categories || []).filter(c => present.has(c)), ...[...present].filter(c => !(C.categories || []).includes(c))];
     let active = params.get("cat") || "all";
 
     const filters = $("#filters");
@@ -93,7 +103,7 @@
       const q = search.value.trim().toLowerCase().replace(/\s+/g, "");
       const list = products.filter(p =>
         (active === "all" || p.category === active) &&
-        (!q || (p.ref + p.catLabel + p.colorLabel + p.color.fr).toLowerCase().replace(/\s+/g, "").includes(q)));
+        (!q || (p.ref + p.nameLabel + p.catLabel + p.colorLabel + p.color.fr + (p.name ? p.name.fr : "")).toLowerCase().replace(/\s+/g, "").includes(q)));
       $("#count").textContent = T.models(list.length);
       $("#grid").innerHTML = list.length ? list.map(card).join("") : `<p class="empty">${T.noResult}</p>`;
     }
@@ -120,32 +130,36 @@
   }
 
   async function product() {
-    const ref = params.get("ref");
+    const id = String(params.get("id") || "").toLowerCase();
+    const ref = String(params.get("ref") || "").toLowerCase();
     const products = await loadProducts();
-    const p = products.find(x => x.ref.toLowerCase() === String(ref).toLowerCase());
+    const p = products.find(x => id ? x.id === id : x.ref.toLowerCase() === ref);
     const root = $("#product");
     if (!p) {
       root.innerHTML = `<p class="empty">${T.notFound}</p><a class="back" href="index.html">${T.back}</a>`;
       return;
     }
-    document.title = `${p.ref} – ${p.catLabel} | Maria Bag`;
+    document.title = `${p.ref} – ${p.nameLabel} | Maria Bag`;
     const desc = (p.description && p.description[lang]) || T.desc(p.catLabel);
-    const order = waLink(T.waMsg(p, productUrl(p.ref)));
+    const order = waLink(T.waMsg(p, productUrl(p)));
 
     root.innerHTML = `
       <a class="back" href="index.html">${T.back}</a>
       <div class="product">
         ${mediaHtml(p)}
         <div class="info">
-          <span class="eyebrow">${esc(p.catLabel)}</span>
+          <span class="eyebrow">${esc(p.nameLabel)}</span>
           <h1 class="ref">${esc(p.ref)}</h1>
           <p class="lead">${esc(desc)}</p>
           <dl class="specs">
             <div><dt>${T.reference}</dt><dd>${esc(p.ref)}</dd></div>
             <div><dt>${T.category}</dt><dd>${esc(p.catLabel)}</dd></div>
             <div><dt>${T.color}</dt><dd>${esc(p.colorLabel)}</dd></div>
+            ${p.model && p.model < 900 ? `<div><dt>${T.model}</dt><dd>${p.model}</dd></div>` : ""}
           </dl>
-          <p class="price">${T.price}</p>
+          ${p.priceLabel
+            ? `<p class="price"><span class="price-label">${T.priceLabel}</span><span class="price-value" dir="ltr">${esc(p.priceLabel)}</span></p>`
+            : `<p class="price">${T.price}</p>`}
           <a class="btn-wa" href="${order}" target="_blank" rel="noopener">${WA_ICON}<span>${T.order}</span></a>
           <p class="muted small">${T.custom}</p>
           <p class="muted small">${T.wholesale}</p>
@@ -153,7 +167,7 @@
       </div>
       <section class="others">
         <h2>${T.others}</h2>
-        <div class="grid grid-small">${products.filter(x => x.ref !== p.ref && x.category === p.category).concat(products.filter(x => x.category !== p.category)).slice(0, 4).map(card).join("")}</div>
+        <div class="grid grid-small">${products.filter(x => x.id !== p.id && x.category === p.category).slice(0, 8).map(card).join("")}</div>
       </section>
       <a class="btn-wa sticky-wa" href="${order}" target="_blank" rel="noopener">${WA_ICON}<span>${T.order}</span></a>`;
 

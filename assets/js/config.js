@@ -6,7 +6,9 @@ window.CONFIG = {
   // Adresse publique du catalogue (utilisée dans les messages WhatsApp et les QR codes)
   siteUrl: "https://catalogue-maria.onrender.com",
   email: "contact@mariabag.com",
-  website: "https://mariabag.com"
+  website: "https://mariabag.com",
+  // Ordre d'affichage des catégories (filtres)
+  categories: ["sac-a-dos", "cartable", "sac-a-main", "cabas", "trousse", "isotherme", "voyage", "sacoche", "secours"]
 };
 
 /* ===== Textes FR / AR ===== */
@@ -20,11 +22,14 @@ window.I18N = {
     wholesale: "Vente en gros et super gros uniquement.",
     search: "Rechercher une référence…",
     all: "Tous",
-    cat: { "sac-a-dos": "Sac à dos", "cartable": "Cartable", "sacoche": "Sacoche" },
-    cats: { "sac-a-dos": "Sacs à dos", "cartable": "Cartables", "sacoche": "Sacoches" },
+    cat: { "sac-a-dos": "Sac à dos", "cartable": "Cartable", "sacoche": "Sacoche", "sac-a-main": "Sac à main", "cabas": "Cabas", "trousse": "Trousse de toilette", "isotherme": "Sac isotherme", "voyage": "Sac de voyage", "secours": "Premiers secours" },
+    cats: { "sac-a-dos": "Sacs à dos", "cartable": "Cartables", "sacoche": "Sacoches", "sac-a-main": "Sacs à main", "cabas": "Cabas", "trousse": "Trousses", "isotherme": "Isothermes", "voyage": "Voyage", "secours": "Premiers secours" },
     models: n => `${n} modèle${n > 1 ? "s" : ""}`,
     noResult: "Aucun modèle ne correspond à votre recherche.",
     price: "Prix de gros sur demande",
+    priceLabel: "Prix de gros",
+    currency: "DA",
+    model: "Modèle",
     order: "Commander sur WhatsApp",
     ask: "Demander le prix",
     back: "← Retour au catalogue",
@@ -37,7 +42,7 @@ window.I18N = {
     videoSoon: "Vidéo bientôt disponible",
     others: "Autres modèles",
     notFound: "Ce modèle est introuvable.",
-    waMsg: (p, url) => `Bonjour Maria Bag, je suis intéressé(e) par le modèle ${p.ref} (${p.catLabel} – ${p.colorLabel}).\nQuantité souhaitée : \n${url}`,
+    waMsg: (p, url) => `Bonjour Maria Bag, je suis intéressé(e) par le modèle ${p.ref} (${p.nameLabel} – ${p.colorLabel})${p.priceLabel ? ' à ' + p.priceLabel : ''}.\nQuantité souhaitée : \n${url}`,
     waGeneral: "Bonjour Maria Bag, je souhaite recevoir votre catalogue de gros.",
     contact: "Une question ? Un projet personnalisé ?",
     footer: "Vente en gros uniquement · El Harrach · El Eulma · Bab Ezzouar · El Hamiz"
@@ -51,11 +56,14 @@ window.I18N = {
     wholesale: "البيع بالجملة ونصف الجملة فقط.",
     search: "ابحث عن مرجع…",
     all: "الكل",
-    cat: { "sac-a-dos": "حقيبة ظهر", "cartable": "محفظة مدرسية", "sacoche": "حقيبة كتف" },
-    cats: { "sac-a-dos": "حقائب الظهر", "cartable": "المحافظ المدرسية", "sacoche": "حقائب الكتف" },
+    cat: { "sac-a-dos": "حقيبة ظهر", "cartable": "محفظة", "sacoche": "حقيبة كتف", "sac-a-main": "حقيبة يد", "cabas": "كاباس", "trousse": "حقيبة أدوات الزينة", "isotherme": "حقيبة حافظة للحرارة", "voyage": "حقيبة سفر", "secours": "إسعافات أولية" },
+    cats: { "sac-a-dos": "حقائب الظهر", "cartable": "المحافظ", "sacoche": "حقائب الكتف", "sac-a-main": "حقائب اليد", "cabas": "كاباس", "trousse": "أدوات الزينة", "isotherme": "حافظة للحرارة", "voyage": "السفر", "secours": "إسعافات أولية" },
     models: n => `${n} موديل`,
     noResult: "لا يوجد موديل مطابق لبحثك.",
     price: "سعر الجملة عند الطلب",
+    priceLabel: "سعر الجملة",
+    currency: "دج",
+    model: "موديل",
     order: "اطلب عبر واتساب",
     ask: "اطلب السعر",
     back: "→ العودة إلى الكتالوج",
@@ -68,7 +76,7 @@ window.I18N = {
     videoSoon: "الفيديو قريبًا",
     others: "موديلات أخرى",
     notFound: "هذا الموديل غير موجود.",
-    waMsg: (p, url) => `السلام عليكم Maria Bag، أنا مهتم بالموديل ${p.ref} (${p.catLabel} – ${p.colorLabel}).\nالكمية المطلوبة: \n${url}`,
+    waMsg: (p, url) => `السلام عليكم Maria Bag، أنا مهتم بالموديل ${p.ref} (${p.nameLabel} – ${p.colorLabel})${p.priceLabel ? ' بسعر ' + p.priceLabel : ''}.\nالكمية المطلوبة: \n${url}`,
     waGeneral: "السلام عليكم Maria Bag، أريد الحصول على كتالوج الجملة.",
     contact: "سؤال؟ مشروع حسب الطلب؟",
     footer: "البيع بالجملة فقط · الحراش · العلمة · باب الزوار · الحميز"

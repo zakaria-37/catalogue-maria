@@ -17,7 +17,8 @@
     .tag img.qr { width: 140px; height: 140px; margin: 0 auto 8px; display: block; }
     .tag .logo, .main .logo { height: 26px; margin: 0 auto 8px; display: block; }
     .tag strong { display: block; font-size: 1.2rem; }
-    .tag span { font-size: .8rem; color: #555; }
+    .tag span { font-size: .8rem; color: #555; display: block; }
+    .tag em { font-style: normal; font-weight: 700; display: block; margin-top: 4px; }
     @media print { .bar { display: none; } body { margin: 8mm; } }
   </style>
 </head>
@@ -40,14 +41,14 @@
     // Les QR codes sont générés par api.qrserver.com : une connexion Internet est nécessaire pour imprimer.
     const qr = (url, size) => `https://api.qrserver.com/v1/create-qr-code/?size=${size}x${size}&margin=0&data=${encodeURIComponent(url)}`;
     document.getElementById("qr-main").src = qr(CONFIG.siteUrl + "/", 440);
-    const cat = { "sac-a-dos": "Sac à dos", "cartable": "Cartable", "sacoche": "Sacoche" };
     fetch("data/products.json").then(r => r.json()).then(list => {
       document.getElementById("tags").innerHTML = list.map(p => `
         <div class="tag">
           <img class="logo" src="images/logo.svg" alt="">
-          <img class="qr" src="${qr(CONFIG.siteUrl + "/produit.html?ref=" + encodeURIComponent(p.ref), 280)}" alt="QR ${p.ref}">
+          <img class="qr" src="${qr(CONFIG.siteUrl + "/produit.html?id=" + encodeURIComponent(p.id), 280)}" alt="QR ${p.ref}">
           <strong>${p.ref}</strong>
-          <span>${cat[p.category] || p.category} · ${p.color.fr}</span>
+          <span>${p.name ? p.name.fr : p.category} · ${p.color.fr}</span>
+          ${p.price && p.price.length ? `<em>${p.price.join(" / ")} DA</em>` : ""}
         </div>`).join("");
     });
   </script>
