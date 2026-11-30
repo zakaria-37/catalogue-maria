@@ -126,7 +126,7 @@
       return `<div class="media media-yt" data-yt="${yt}"><img src="${img}" alt="${esc(p.ref)}">
         <button class="play" type="button" aria-label="${T.playVideo}"><span>▶</span>${T.playVideo}</button></div>`;
     }
-    return `<div class="media"><video src="${esc(p.video)}" poster="${img}" autoplay muted loop playsinline controls preload="metadata"></video></div>`;
+    return `<div class="media media-video"><video src="${esc(p.video)}" poster="${img}" autoplay muted loop playsinline controls preload="metadata"></video></div>`;
   }
 
   async function product() {

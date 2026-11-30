@@ -217,7 +217,7 @@
   ],
   "image": "images/produits/mb-2024-gm.webp",
   "imageHd": "images/produits/mb-2024-gm-hd.webp",
-  "video": ""
+  "video": "videos/cabas-classique.mp4"
  },
  {
   "id": "mb-2024-pm",
@@ -237,7 +237,7 @@
   ],
   "image": "images/produits/mb-2024-pm.webp",
   "imageHd": "images/produits/mb-2024-pm-hd.webp",
-  "video": ""
+  "video": "videos/cabas-classique.mp4"
  },
  {
   "id": "mb-2024-mm",
@@ -257,7 +257,7 @@
   ],
   "image": "images/produits/mb-2024-mm.webp",
   "imageHd": "images/produits/mb-2024-mm-hd.webp",
-  "video": ""
+  "video": "videos/cabas-classique.mp4"
  },
  {
   "id": "mb-1228",
@@ -1318,7 +1318,7 @@
   ],
   "image": "images/produits/mb-329.webp",
   "imageHd": "images/produits/mb-329-hd.webp",
-  "video": ""
+  "video": "videos/cabas-classique.mp4"
  },
  {
   "id": "mb-2020-1",
@@ -1336,7 +1336,7 @@
   "price": [],
   "image": "images/produits/mb-2020-1.webp",
   "imageHd": "images/produits/mb-2020-1-hd.webp",
-  "video": ""
+  "video": "videos/cabas-classique.mp4"
  },
  {
   "id": "mb-069",
