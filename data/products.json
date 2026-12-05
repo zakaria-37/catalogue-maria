@@ -766,5 +766,29 @@
    "fr": "Trousse de toilette sobre, aspect cuir mat, avec fermeture zippée et poignée latérale.",
    "ar": "حقيبة أدوات زينة بتصميم بسيط وملمس جلدي مطفي، بسحاب ومقبض جانبي."
   }
+ },
+ {
+  "id": "mb-410",
+  "ref": "MB-410",
+  "model": 957,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   250
+  ],
+  "image": "images/produits/mb-410.webp",
+  "imageHd": "images/produits/mb-410-hd.webp",
+  "video": "videos/mb-410.mp4",
+  "description": {
+   "fr": "Trousse de toilette simple en tissu, avec fermeture zippée et poignée latérale.",
+   "ar": "حقيبة أدوات زينة بسيطة من القماش، بسحاب ومقبض جانبي."
+  }
  }
 ]
