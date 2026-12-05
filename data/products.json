@@ -1054,5 +1054,53 @@
    "fr": "Sac de sport MB SPORT en tissu noir, poches avant zippées, deux anses et bandoulière.",
    "ar": "حقيبة رياضية MB SPORT من القماش الأسود، بجيوب أمامية بسحاب ومقبضين وحزام كتف."
   }
+ },
+ {
+  "id": "mb-1213",
+  "ref": "MB1213",
+  "model": 969,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport MB SPORT",
+   "ar": "حقيبة رياضية MB SPORT"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1300
+  ],
+  "image": "images/produits/mb-1213.webp",
+  "imageHd": "images/produits/mb-1213-hd.webp",
+  "video": "videos/mb-1213.mp4",
+  "description": {
+   "fr": "Sac de sport MB SPORT en tissu noir, poche avant zippée, poches latérales, deux anses et bandoulière.",
+   "ar": "حقيبة رياضية MB SPORT من القماش الأسود، بجيب أمامي بسحاب وجيوب جانبية ومقبضين وحزام كتف."
+  }
+ },
+ {
+  "id": "mb-2024-pm",
+  "ref": "2024 PM",
+  "model": 970,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage petit modèle",
+   "ar": "حقيبة سفر مقاس صغير"
+  },
+  "color": {
+   "fr": "Gris anthracite et rose",
+   "ar": "رمادي داكن ووردي"
+  },
+  "price": [
+   1500
+  ],
+  "image": "images/produits/mb-2024-pm.webp",
+  "imageHd": "images/produits/mb-2024-pm-hd.webp",
+  "video": "videos/mb-2024-pm.mp4",
+  "description": {
+   "fr": "Sac de voyage petit modèle Maria Bag, poche avant zippée à bande rose, poches latérales et deux anses.",
+   "ar": "حقيبة سفر مقاس صغير Maria Bag، بجيب أمامي بسحاب بشريط وردي وجيوب جانبية ومقبضين."
+  }
  }
 ]
