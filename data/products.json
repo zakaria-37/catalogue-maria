@@ -528,6 +528,30 @@
   }
  },
  {
+  "id": "mb-1226",
+  "ref": "MB-1226",
+  "model": 968,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1800
+  ],
+  "image": "images/produits/mb-1226.webp",
+  "imageHd": "images/produits/mb-1226-hd.webp",
+  "video": "videos/mb-1226.mp4",
+  "description": {
+   "fr": "Sac à dos noir Maria Bag, plusieurs compartiments zippés, poches latérales et bretelles réglables.",
+   "ar": "حقيبة ظهر سوداء Maria Bag، بعدة جيوب بسحاب وجيوب جانبية وأحزمة قابلة للتعديل."
+  }
+ },
+ {
   "id": "mb-0626",
   "ref": "MB-0626",
   "model": 1,
@@ -981,6 +1005,54 @@
   "description": {
    "fr": "Sac de sport forme polochon en tissu noir, grand volume, fermeture zippée et deux anses portées main.",
    "ar": "حقيبة رياضية أسطوانية من القماش الأسود، سعة كبيرة بسحاب ومقبضان للحمل باليد."
+  }
+ },
+ {
+  "id": "mb-sport-gm-2026",
+  "ref": "MB SPORT GM 2026",
+  "model": 966,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport MB SPORT",
+   "ar": "حقيبة رياضية MB SPORT"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1300
+  ],
+  "image": "images/produits/mb-sport-gm-2026.webp",
+  "imageHd": "images/produits/mb-sport-gm-2026-hd.webp",
+  "video": "videos/mb-sport-gm-2026.mp4",
+  "description": {
+   "fr": "Sac de sport grand modèle MB SPORT en tissu noir texturé, grande ouverture zippée, poche avant zippée et poches latérales.",
+   "ar": "حقيبة رياضية مقاس كبير MB SPORT من القماش الأسود، بفتحة كبيرة بسحاب وجيب أمامي وجيوب جانبية."
+  }
+ },
+ {
+  "id": "mb-014",
+  "ref": "MB014",
+  "model": 967,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport MB SPORT",
+   "ar": "حقيبة رياضية MB SPORT"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1100
+  ],
+  "image": "images/produits/mb-014.webp",
+  "imageHd": "images/produits/mb-014-hd.webp",
+  "video": "videos/mb-014.mp4",
+  "description": {
+   "fr": "Sac de sport MB SPORT en tissu noir, poches avant zippées, deux anses et bandoulière.",
+   "ar": "حقيبة رياضية MB SPORT من القماش الأسود، بجيوب أمامية بسحاب ومقبضين وحزام كتف."
   }
  }
 ]
