@@ -670,5 +670,53 @@
    "fr": "Trousse de toilette avec fermeture zippée, poignée latérale et logo Maria Bag. Existe aussi en bleu marine.",
    "ar": "حقيبة أدوات زينة بسحاب ومقبض جانبي وشعار Maria Bag. متوفرة أيضًا باللون الأزرق الداكن."
   }
+ },
+ {
+  "id": "mb-392",
+  "ref": "MB-392",
+  "model": 953,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   500
+  ],
+  "image": "images/produits/mb-392.webp",
+  "imageHd": "images/produits/mb-392-hd.webp",
+  "video": "videos/mb-392.mp4",
+  "description": {
+   "fr": "Trousse de toilette avec poche avant zippée, poignée latérale et logo Maria Bag.",
+   "ar": "حقيبة أدوات زينة بجيب أمامي بسحاب ومقبض جانبي وشعار Maria Bag."
+  }
+ },
+ {
+  "id": "mb-392-b",
+  "ref": "MB-392 B",
+  "model": 954,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   400
+  ],
+  "image": "images/produits/mb-392-b.webp",
+  "imageHd": "images/produits/mb-392-b-hd.webp",
+  "video": "videos/mb-392-b.mp4",
+  "description": {
+   "fr": "Trousse de toilette en tissu avec poche avant zippée, double fermeture et poignée latérale.",
+   "ar": "حقيبة أدوات زينة من القماش بجيب أمامي بسحاب وسحاب مزدوج ومقبض جانبي."
+  }
  }
 ]
