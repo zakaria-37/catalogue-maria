@@ -790,5 +790,53 @@
    "fr": "Trousse de toilette simple en tissu, avec fermeture zippée et poignée latérale.",
    "ar": "حقيبة أدوات زينة بسيطة من القماش، بسحاب ومقبض جانبي."
   }
+ },
+ {
+  "id": "mb-411",
+  "ref": "MB-411",
+  "model": 958,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   350
+  ],
+  "image": "images/produits/mb-411.webp",
+  "imageHd": "images/produits/mb-411-hd.webp",
+  "video": "videos/mb-411.mp4",
+  "description": {
+   "fr": "Trousse de toilette en tissu chiné bleu marine, grande ouverture zippée, poche avant zippée et poignée latérale.",
+   "ar": "حقيبة أدوات زينة من القماش الأزرق الداكن، بفتحة كبيرة بسحاب وجيب أمامي بسحاب ومقبض جانبي."
+  }
+ },
+ {
+  "id": "mb-412",
+  "ref": "MB-412",
+  "model": 959,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Bleu marine et noir verni",
+   "ar": "أزرق داكن وأسود لامع"
+  },
+  "price": [
+   350
+  ],
+  "image": "images/produits/mb-412.webp",
+  "imageHd": "images/produits/mb-412-hd.webp",
+  "video": "videos/mb-412.mp4",
+  "description": {
+   "fr": "Trousse de toilette en tissu bleu marine avec façade effet verni noir, fermeture zippée et poignée latérale.",
+   "ar": "حقيبة أدوات زينة من القماش الأزرق الداكن بواجهة سوداء لامعة، بسحاب ومقبض جانبي."
+  }
  }
 ]
