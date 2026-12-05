@@ -958,5 +958,29 @@
    "fr": "Sac de voyage en tissu noir, grande fermeture zippée, poche avant et poignées renforcées en simili cuir.",
    "ar": "حقيبة سفر من القماش الأسود، بسحاب كبير وجيب أمامي ومقابض مدعّمة بالجلد الاصطناعي."
   }
+ },
+ {
+  "id": "mb-140",
+  "ref": "MB140",
+  "model": 965,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport",
+   "ar": "حقيبة رياضية"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1400
+  ],
+  "image": "images/produits/mb-140.webp",
+  "imageHd": "images/produits/mb-140-hd.webp",
+  "video": "videos/mb-140.mp4",
+  "description": {
+   "fr": "Sac de sport forme polochon en tissu noir, grand volume, fermeture zippée et deux anses portées main.",
+   "ar": "حقيبة رياضية أسطوانية من القماش الأسود، سعة كبيرة بسحاب ومقبضان للحمل باليد."
+  }
  }
 ]
