@@ -77,7 +77,44 @@
       </a>`;
   }
 
+  /* ---------- Ouverture vidéo (une fois par session) ---------- */
+  function intro(force) {
+    if (!force) {
+      try { if (sessionStorage.getItem("mb-intro")) return; sessionStorage.setItem("mb-intro", "1"); } catch (e) {}
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    }
+    const el = document.createElement("div");
+    el.className = "intro";
+    el.innerHTML = `<video src="videos/intro.mp4" poster="images/intro-poster.webp" muted playsinline autoplay preload="auto"></video>
+      <button type="button" class="intro-sound" aria-label="Son">🔇</button>
+      <div class="intro-bar"><span></span></div>
+      <button type="button" class="intro-skip">${T.introSkip} →</button>`;
+    document.body.appendChild(el); document.body.classList.add("intro-open");
+    const v = $("video", el), bar = $(".intro-bar span", el), snd = $(".intro-sound", el);
+    let done = false;
+    const close = () => {
+      if (done) return; done = true;
+      el.classList.add("out"); document.body.classList.remove("intro-open");
+      setTimeout(() => el.remove(), 600);
+    };
+    v.addEventListener("ended", close);
+    v.addEventListener("error", close);
+    v.addEventListener("timeupdate", () => { if (v.duration) bar.style.width = (100 * v.currentTime / v.duration) + "%"; });
+    $(".intro-skip", el).addEventListener("click", close);
+    snd.addEventListener("click", () => { v.muted = !v.muted; snd.textContent = v.muted ? "🔇" : "🔊"; v.play(); });
+    const p = v.play(); if (p && p.catch) p.catch(() => {});
+    setTimeout(() => { if (!done && v.currentTime === 0) close(); }, 6000);
+    requestAnimationFrame(() => el.classList.add("in"));
+  }
+
   async function catalogue() {
+    intro();
+    const hero = $(".hero > div");
+    if (hero && !$(".intro-replay", hero)) {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "intro-replay"; b.textContent = "▶ " + T.introReplay;
+      b.addEventListener("click", () => intro(true)); hero.appendChild(b);
+    }
     $("#eyebrow").textContent = T.eyebrow;
     $("#hero-title").innerHTML = T.heroTitle;
     $("#hero-text").textContent = T.heroText;
