@@ -19,6 +19,8 @@ Le catalogue en ligne sert pendant une foire de 9 jours. Les clients scannent un
 
 ## État actuel (5 décembre 2026)
 
+> **Remise à zéro le 5 décembre :** le catalogue ne contient plus que les **26 produits** qui ont une vidéo de montage Maria Bag. Les 84 autres modèles du PDF et leurs photos ont été supprimés à la demande du client. Ils restent dans l'historique Git (commit `da189e5`) si besoin. Les paragraphes ci-dessous sur les 105 modèles décrivent l'état d'avant cette remise à zéro.
+
 - **105 modèles** avec leur référence, leur prix de gros, une photo sur fond blanc (miniature de 420 px et version HD de 1080 px) et un nom en français et en arabe. Ils sont rangés en 9 catégories : sac-a-dos, cartable, sac-a-main, cabas, trousse, isotherme, voyage, sacoche, secours.
 - 102 modèles viennent du PDF catalogue « cataaa (1).pdf ». Les 3 autres viennent de l'ancien site mariabag.com : MB-1032, MB-1016 et MB-335-1.
 - **110 modèles** depuis le 5 décembre : 5 nouveaux ont été ajoutés (MB-345-2, MB-2032, MB-0419, MB-2401 et MB SPORT 2026 GM, ce dernier dans la catégorie voyage).
@@ -28,7 +30,7 @@ Le catalogue en ligne sert pendant une foire de 9 jours. Les clients scannent un
 - Chaque page produit affiche : « Ce modèle existe aussi en d'autres couleurs » (texte `otherColors` dans `assets/js/config.js`).
 - La page produit montre la vidéo en format portrait. Elle démarre automatiquement, sans le son. Elle affiche aussi la référence, le prix et un bouton WhatsApp avec un message déjà rempli (référence, couleur, prix, lien du produit).
 - `qr.html` est la page à imprimer pour le stand : un grand QR code vers le catalogue et une étiquette avec QR code par produit.
-- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v4`), ce qui aide quand le réseau de la foire est faible.
+- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v5`), ce qui aide quand le réseau de la foire est faible.
 
 ## Points en attente
 
