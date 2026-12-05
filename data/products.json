@@ -622,5 +622,29 @@
    "fr": "Sac de sport grand modèle de la collection MB SPORT, avec poches zippées.",
    "ar": "حقيبة رياضية مقاس كبير من مجموعة MB SPORT، بجيوب بسحاب."
   }
+ },
+ {
+  "id": "mb-391",
+  "ref": "MB-391",
+  "model": 951,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-391.webp",
+  "imageHd": "images/produits/mb-391-hd.webp",
+  "video": "videos/mb-391.mp4",
+  "description": {
+   "fr": "Trousse de toilette avec fermeture zippée, poignée latérale et grand logo Maria Bag.",
+   "ar": "حقيبة أدوات زينة بسحاب ومقبض جانبي وشعار Maria Bag كبير."
+  }
  }
 ]
