@@ -910,5 +910,29 @@
    "fr": "Sac isotherme qui garde au chaud et au froid, avec poignée de transport, bandoulière réglable et logo Maria Bag.",
    "ar": "حقيبة حافظة تحافظ على الحرارة والبرودة، بمقبض للحمل وحزام كتف قابل للتعديل وشعار Maria Bag."
   }
+ },
+ {
+  "id": "mb-08",
+  "ref": "MB08",
+  "model": 963,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme thermique chaud et froid",
+   "ar": "حقيبة حرارية حافظة للحرارة والبرودة"
+  },
+  "color": {
+   "fr": "Vert anis",
+   "ar": "أخضر فاتح"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-08.webp",
+  "imageHd": "images/produits/mb-08-hd.webp",
+  "video": "videos/mb-08.mp4",
+  "description": {
+   "fr": "Sac isotherme thermique qui garde au chaud et au froid, avec poignée de transport, bandoulière réglable et logo Maria Bag.",
+   "ar": "حقيبة حرارية تحافظ على الحرارة والبرودة، بمقبض للحمل وحزام كتف قابل للتعديل وشعار Maria Bag."
+  }
  }
 ]
