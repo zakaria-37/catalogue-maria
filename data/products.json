@@ -838,5 +838,53 @@
    "fr": "Trousse de toilette en tissu bleu marine avec façade effet verni noir, fermeture zippée et poignée latérale.",
    "ar": "حقيبة أدوات زينة من القماش الأزرق الداكن بواجهة سوداء لامعة، بسحاب ومقبض جانبي."
   }
+ },
+ {
+  "id": "mb-03",
+  "ref": "MB03",
+  "model": 960,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme",
+   "ar": "حقيبة حافظة للحرارة"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-03.webp",
+  "imageHd": "images/produits/mb-03-hd.webp",
+  "video": "videos/mb-03.mp4",
+  "description": {
+   "fr": "Sac isotherme à double compartiment zippé, poignée de transport et bandoulière réglable, logo Maria Bag.",
+   "ar": "حقيبة حافظة للحرارة بجزأين بسحاب، مقبض للحمل وحزام كتف قابل للتعديل، بشعار Maria Bag."
+  }
+ },
+ {
+  "id": "mb-04",
+  "ref": "MB04",
+  "model": 961,
+  "category": "isotherme",
+  "name": {
+   "fr": "Sac isotherme",
+   "ar": "حقيبة حافظة للحرارة"
+  },
+  "color": {
+   "fr": "Vert anis",
+   "ar": "أخضر فاتح"
+  },
+  "price": [
+   1000
+  ],
+  "image": "images/produits/mb-04.webp",
+  "imageHd": "images/produits/mb-04-hd.webp",
+  "video": "videos/mb-04.mp4",
+  "description": {
+   "fr": "Sac isotherme à double compartiment zippé, poignée de transport et bandoulière réglable, logo Maria Bag.",
+   "ar": "حقيبة حافظة للحرارة بجزأين بسحاب، مقبض للحمل وحزام كتف قابل للتعديل، بشعار Maria Bag."
+  }
  }
 ]
