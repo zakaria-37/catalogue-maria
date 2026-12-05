@@ -33,7 +33,10 @@
     $("#header").innerHTML = `
       <div class="wrap header-inner">
         <a href="index.html" class="logo" aria-label="Maria Bag"><img src="images/logo.svg" alt="Maria Bag"></a>
-        <button class="lang-btn" type="button" data-lang="${other}">${T.switchTo}</button>
+        <nav class="header-nav">
+          ${$("#catalogue") ? `<a href="#catalogue" class="nav-link">${T.navCatalogue}</a>` : `<a href="index.html#catalogue" class="nav-link">${T.navCatalogue}</a>`}
+          <button class="lang-btn" type="button" data-lang="${other}">${T.switchTo}</button>
+        </nav>
       </div>`;
     $(".lang-btn").addEventListener("click", e => {
       localStorage.setItem("mb-lang", e.currentTarget.dataset.lang);
@@ -77,54 +80,55 @@
       </a>`;
   }
 
-  /* ---------- Ouverture vidéo (une fois par session) ---------- */
-  function intro(force) {
-    if (!force) {
-      try { if (sessionStorage.getItem("mb-intro")) return; sessionStorage.setItem("mb-intro", "1"); } catch (e) {}
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    }
-    const el = document.createElement("div");
-    el.className = "intro";
-    el.innerHTML = `<video src="videos/intro.mp4" poster="images/intro-poster.webp" muted playsinline autoplay preload="auto"></video>
-      <button type="button" class="intro-sound" aria-label="Son">🔇</button>
-      <div class="intro-bar"><span></span></div>
-      <button type="button" class="intro-skip">${T.introSkip} →</button>`;
-    document.body.appendChild(el); document.body.classList.add("intro-open");
-    const v = $("video", el), bar = $(".intro-bar span", el), snd = $(".intro-sound", el);
-    let done = false;
-    const close = () => {
-      if (done) return; done = true;
-      el.classList.add("out"); document.body.classList.remove("intro-open");
-      setTimeout(() => el.remove(), 600);
-    };
-    v.addEventListener("ended", close);
-    v.addEventListener("error", close);
-    v.addEventListener("timeupdate", () => { if (v.duration) bar.style.width = (100 * v.currentTime / v.duration) + "%"; });
-    $(".intro-skip", el).addEventListener("click", close);
-    snd.addEventListener("click", () => { v.muted = !v.muted; snd.textContent = v.muted ? "🔇" : "🔊"; v.play(); });
-    const p = v.play(); if (p && p.catch) p.catch(() => {});
-    setTimeout(() => { if (!done && v.currentTime === 0) close(); }, 6000);
-    requestAnimationFrame(() => el.classList.add("in"));
+  /* ---------- Ouverture : insigne animé (4 s) ---------- */
+  function splash() {
+    const el = $("#splash"); if (!el) return;
+    document.body.classList.add("splash-on");
+    const close = () => { el.classList.add("out"); document.body.classList.remove("splash-on"); setTimeout(() => el.remove(), 700); };
+    const t = setTimeout(close, 3500);
+    el.addEventListener("click", () => { clearTimeout(t); close(); });
   }
 
   async function catalogue() {
-    intro();
-    const hero = $(".hero > div");
-    if (hero && !$(".intro-replay", hero)) {
-      const b = document.createElement("button");
-      b.type = "button"; b.className = "intro-replay"; b.textContent = "▶ " + T.introReplay;
-      b.addEventListener("click", () => intro(true)); hero.appendChild(b);
-    }
+    splash();
     $("#eyebrow").textContent = T.eyebrow;
     $("#hero-title").innerHTML = T.heroTitle;
     $("#hero-text").textContent = T.heroText;
-    $("#wholesale").textContent = T.wholesale;
+    $("#cta-cat").textContent = T.ctaCatalogue;
+    const ctaWa = $("#cta-wa"); ctaWa.href = waLink(T.waGeneral); ctaWa.innerHTML = WA_ICON + `<span>${T.ctaWa}</span>`;
+    $("#col-eyebrow").textContent = T.colEyebrow; $("#col-title").textContent = T.colTitle;
+    $("#cat-eyebrow").textContent = T.catEyebrow; $("#cat-title").textContent = T.catTitle;
+    $("#how-eyebrow").textContent = T.howEyebrow; $("#how-title").textContent = T.howTitle;
+    $("#steps").innerHTML = T.steps.map(([h, d], i) => `<li><span class="step-n">0${i + 1}</span><h3>${h}</h3><p>${d}</p></li>`).join("");
+    $("#extras").innerHTML = `
+      <div class="extra"><h3>${T.customTitle}</h3><p>${T.custom}</p></div>
+      <div class="extra"><h3>${T.shopsTitle}</h3><p>${T.shops}</p><p class="muted small">${T.wholesale}</p></div>
+      <a class="extra extra-wa" href="${waLink(T.waGeneral)}" target="_blank" rel="noopener">${WA_ICON}<span><strong>${T.ctaWa}</strong><span dir="ltr">${C.whatsappDisplay}</span></span></a>`;
     const search = $("#search"); search.placeholder = T.search;
 
     const products = await loadProducts();
+    $("#stats").innerHTML = T.stats(products.length).map(([v, l]) => `<li><strong>${v}</strong><span>${l}</span></li>`).join("");
+    const byId = Object.fromEntries(products.map(p => [p.id, p]));
+    const pick = ["mb-341-2", "mb-324", "mb-2042", "mb-412"].map(i => byId[i]).filter(Boolean);
+    $("#hero-visual").innerHTML = pick.map((p, i) =>
+      `<a class="hv hv-${i}" href="produit.html?id=${encodeURIComponent(p.id)}"><img src="${esc(i === 0 ? p.imageHd : p.image)}" alt="${esc(p.ref)}"${i ? ' loading="lazy"' : ""}><span>${esc(p.ref)}</span></a>`).join("");
+
     const present = new Set(products.map(p => p.category));
     const cats = [...(C.categories || []).filter(c => present.has(c)), ...[...present].filter(c => !(C.categories || []).includes(c))];
     let active = params.get("cat") || "all";
+
+    $("#cat-tiles").innerHTML = cats.map(c => {
+      const list = products.filter(p => p.category === c), p = list[0];
+      return `<button type="button" class="tile" data-cat="${c}">
+        <span class="tile-img"><img src="${esc(p.image)}" alt="" loading="lazy"></span>
+        <span class="tile-body"><strong>${T.cats[c] || c}</strong><span>${T.models(list.length)}</span><span class="tile-go">${T.see} →</span></span>
+      </button>`;
+    }).join("");
+    $("#cat-tiles").addEventListener("click", e => {
+      const b = e.target.closest(".tile"); if (!b) return;
+      active = b.dataset.cat; render();
+      $("#catalogue").scrollIntoView({ behavior: "smooth" });
+    });
 
     const filters = $("#filters");
     filters.innerHTML = [["all", T.all], ...cats.map(c => [c, T.cats[c] || c])]
