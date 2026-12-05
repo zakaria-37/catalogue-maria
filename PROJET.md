@@ -21,20 +21,14 @@ Le catalogue en ligne sert pendant une foire de 9 jours. Les clients scannent un
 
 - **105 modèles** avec leur référence, leur prix de gros, une photo sur fond blanc (miniature de 420 px et version HD de 1080 px) et un nom en français et en arabe. Ils sont rangés en 9 catégories : sac-a-dos, cartable, sac-a-main, cabas, trousse, isotherme, voyage, sacoche, secours.
 - 102 modèles viennent du PDF catalogue « cataaa (1).pdf ». Les 3 autres viennent de l'ancien site mariabag.com : MB-1032, MB-1016 et MB-335-1.
-- **18 produits ont une vidéo** (MP4 vertical 720p, de 2 à 4 Mo, dans `videos/`) :
-
-  | Vidéo | Produits |
-  |---|---|
-  | `cabas-classique.mp4` | MB-2024 GM / PM / MM, MB-329, MB-2020_1 |
-  | `sac-a-dos-mb-726.mp4` | MB-726 GM, MB-726 PM |
-  | `sac-a-dos-pc-mb-1226-3131.mp4` | MB-1226, MB-3131 |
-  | `cartable-mb-1032-335.mp4` | MB-1032, MB-335, MB-1033 |
-  | `cartable-black-star.mp4` | MB-5957, MB-337, MB-335 (marron, id `mb-335-m71`), MB-335-1, MB-1230 |
-  | `sac-a-dos-mb-1016.mp4` | MB-1016 |
-
+- **110 modèles** depuis le 5 décembre : 5 nouveaux ont été ajoutés (MB-345-2, MB-2032, MB-0419, MB-2401 et MB SPORT 2026 GM, ce dernier dans la catégorie voyage).
+- **26 produits ont une vidéo de montage Maria Bag** (MP4 vertical 720p, de 0,6 à 4,2 Mo). Chaque fichier porte l'id du produit : `videos/<id>.mp4`. Les 6 anciennes vidéos ont été supprimées.
+  Ces 26 produits ont aussi une nouvelle photo (sur le fond d'origine du studio, non détourée), une couleur mise à jour et une description FR/AR.
+  Liste : MB-341_2, MB-G515 (la vidéo affiche « J515 »), MB-345-2, MB-G518, MB-380, MB-379, MB-G514, MB-041, MB-2032, MB-027, MB-378, MB-2042, MB-2043, MB-324, MB-0419, MB-726 GM, MB-726 PM, MB-2455, MB-2029 (prix passé à 1 200 DA), MB-2401, MB-2467, MB-1228, MB-0626, MB-2021, MB-2033, MB SPORT 2026 GM.
+- Chaque page produit affiche : « Ce modèle existe aussi en d'autres couleurs » (texte `otherColors` dans `assets/js/config.js`).
 - La page produit montre la vidéo en format portrait. Elle démarre automatiquement, sans le son. Elle affiche aussi la référence, le prix et un bouton WhatsApp avec un message déjà rempli (référence, couleur, prix, lien du produit).
 - `qr.html` est la page à imprimer pour le stand : un grand QR code vers le catalogue et une étiquette avec QR code par produit.
-- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v3`), ce qui aide quand le réseau de la foire est faible.
+- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v4`), ce qui aide quand le réseau de la foire est faible.
 
 ## Points en attente
 

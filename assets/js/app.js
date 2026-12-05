@@ -157,6 +157,7 @@
             <div><dt>${T.color}</dt><dd>${esc(p.colorLabel)}</dd></div>
             ${p.model && p.model < 900 ? `<div><dt>${T.model}</dt><dd>${p.model}</dd></div>` : ""}
           </dl>
+          <p class="other-colors">${T.otherColors}</p>
           ${p.priceLabel
             ? `<p class="price"><span class="price-label">${T.priceLabel}</span><span class="price-value" dir="ltr">${esc(p.priceLabel)}</span></p>`
             : `<p class="price">${T.price}</p>`}

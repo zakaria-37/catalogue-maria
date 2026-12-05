@@ -17,7 +17,11 @@
   ],
   "image": "images/produits/mb-0626.webp",
   "imageHd": "images/produits/mb-0626-hd.webp",
-  "video": ""
+  "video": "videos/mb-0626.mp4",
+  "description": {
+   "fr": "Sac à dos avec poche avant zippée et bretelles réglables.",
+   "ar": "حقيبة ظهر بجيب أمامي بسحاب وأحزمة قابلة للتعديل."
+  }
  },
  {
   "id": "mb-335",
@@ -37,7 +41,7 @@
   ],
   "image": "images/produits/mb-335.webp",
   "imageHd": "images/produits/mb-335-hd.webp",
-  "video": "videos/cartable-mb-1032-335.mp4"
+  "video": ""
  },
  {
   "id": "mb-324",
@@ -49,15 +53,19 @@
    "ar": "حقيبة ظهر للحاسوب"
   },
   "color": {
-   "fr": "Noir / liseré bordeaux",
-   "ar": "أسود / حواف عنابية"
+   "fr": "Bordeaux",
+   "ar": "عنابي"
   },
   "price": [
    2000
   ],
   "image": "images/produits/mb-324.webp",
   "imageHd": "images/produits/mb-324-hd.webp",
-  "video": ""
+  "video": "videos/mb-324.mp4",
+  "description": {
+   "fr": "Sac à dos avec poches zippées et grand logo Maria Bag.",
+   "ar": "حقيبة ظهر بجيوب بسحاب وشعار Maria Bag كبير."
+  }
  },
  {
   "id": "mb-726-pm",
@@ -77,7 +85,11 @@
   ],
   "image": "images/produits/mb-726-pm.webp",
   "imageHd": "images/produits/mb-726-pm-hd.webp",
-  "video": "videos/sac-a-dos-mb-726.mp4"
+  "video": "videos/mb-726-pm.mp4",
+  "description": {
+   "fr": "Sac à dos petit modèle avec poche avant zippée.",
+   "ar": "حقيبة ظهر مقاس صغير بجيب أمامي بسحاب."
+  }
  },
  {
   "id": "mb-3131",
@@ -97,7 +109,7 @@
   ],
   "image": "images/produits/mb-3131.webp",
   "imageHd": "images/produits/mb-3131-hd.webp",
-  "video": "videos/sac-a-dos-pc-mb-1226-3131.mp4"
+  "video": ""
  },
  {
   "id": "mb-5957",
@@ -117,7 +129,7 @@
   ],
   "image": "images/produits/mb-5957.webp",
   "imageHd": "images/produits/mb-5957-hd.webp",
-  "video": "videos/cartable-black-star.mp4"
+  "video": ""
  },
  {
   "id": "mb-1017",
@@ -157,7 +169,7 @@
   ],
   "image": "images/produits/mb-1226.webp",
   "imageHd": "images/produits/mb-1226-hd.webp",
-  "video": "videos/sac-a-dos-pc-mb-1226-3131.mp4"
+  "video": ""
  },
  {
   "id": "mb-234",
@@ -217,7 +229,7 @@
   ],
   "image": "images/produits/mb-2024-gm.webp",
   "imageHd": "images/produits/mb-2024-gm-hd.webp",
-  "video": "videos/cabas-classique.mp4"
+  "video": ""
  },
  {
   "id": "mb-2024-pm",
@@ -237,7 +249,7 @@
   ],
   "image": "images/produits/mb-2024-pm.webp",
   "imageHd": "images/produits/mb-2024-pm-hd.webp",
-  "video": "videos/cabas-classique.mp4"
+  "video": ""
  },
  {
   "id": "mb-2024-mm",
@@ -257,7 +269,7 @@
   ],
   "image": "images/produits/mb-2024-mm.webp",
   "imageHd": "images/produits/mb-2024-mm-hd.webp",
-  "video": "videos/cabas-classique.mp4"
+  "video": ""
  },
  {
   "id": "mb-1228",
@@ -277,7 +289,11 @@
   ],
   "image": "images/produits/mb-1228.webp",
   "imageHd": "images/produits/mb-1228-hd.webp",
-  "video": ""
+  "video": "videos/mb-1228.mp4",
+  "description": {
+   "fr": "Sac à dos multi-compartiments avec dos rembourré.",
+   "ar": "حقيبة ظهر متعددة الأقسام بظهر مبطن."
+  }
  },
  {
   "id": "mb-726-gm",
@@ -297,7 +313,11 @@
   ],
   "image": "images/produits/mb-726-gm.webp",
   "imageHd": "images/produits/mb-726-gm-hd.webp",
-  "video": "videos/sac-a-dos-mb-726.mp4"
+  "video": "videos/mb-726-gm.mp4",
+  "description": {
+   "fr": "Sac à dos grand modèle : bretelles réglables et grand rangement intérieur.",
+   "ar": "حقيبة ظهر مقاس كبير: أحزمة قابلة للتعديل ومساحة داخلية كبيرة."
+  }
  },
  {
   "id": "mb-1224",
@@ -529,15 +549,19 @@
    "ar": "حقيبة أدوات الزينة"
   },
   "color": {
-   "fr": "Beige / Marron",
-   "ar": "بيج / بني"
+   "fr": "Beige / camel",
+   "ar": "بيج / جملي"
   },
   "price": [
    400
   ],
   "image": "images/produits/mb-027.webp",
   "imageHd": "images/produits/mb-027-hd.webp",
-  "video": ""
+  "video": "videos/mb-027.mp4",
+  "description": {
+   "fr": "Trousse de toilette avec face transparente fumée et dragonne. Style élégant.",
+   "ar": "حقيبة أدوات زينة بواجهة شفافة مدخنة وحزام يد. تصميم أنيق."
+  }
  },
  {
   "id": "mb-g515",
@@ -557,7 +581,11 @@
   ],
   "image": "images/produits/mb-g515.webp",
   "imageHd": "images/produits/mb-g515-hd.webp",
-  "video": ""
+  "video": "videos/mb-g515.mp4",
+  "description": {
+   "fr": "Pack 5 pièces : un grand sac transparent avec un vanity et 3 trousses assorties.",
+   "ar": "مجموعة من 5 قطع: حقيبة شفافة كبيرة مع حقيبة زينة و3 حقائب صغيرة متناسقة."
+  }
  },
  {
   "id": "mb-029",
@@ -689,15 +717,19 @@
    "ar": "حقيبة أدوات الزينة 5 قطع"
   },
   "color": {
-   "fr": "Rose imprimé fleuri",
-   "ar": "وردي بنقوش زهرية"
+   "fr": "Rose imprimé",
+   "ar": "وردي مطبوع"
   },
   "price": [
    1300
   ],
   "image": "images/produits/mb-341-2.webp",
   "imageHd": "images/produits/mb-341-2-hd.webp",
-  "video": ""
+  "video": "videos/mb-341-2.mp4",
+  "description": {
+   "fr": "Pack 5 pièces : un sac transparent et des trousses assorties. Idéal pour ranger le maquillage et les accessoires.",
+   "ar": "مجموعة من 5 قطع: حقيبة شفافة مع حقائب زينة متناسقة. مثالية لترتيب أدوات التجميل والإكسسوارات."
+  }
  },
  {
   "id": "mb-398",
@@ -729,15 +761,19 @@
    "ar": "حقيبة أدوات الزينة"
   },
   "color": {
-   "fr": "Rose transparent",
-   "ar": "وردي شفاف"
+   "fr": "Blanc imprimé / rose",
+   "ar": "أبيض مطبوع / وردي"
   },
   "price": [
    650
   ],
   "image": "images/produits/mb-g514.webp",
   "imageHd": "images/produits/mb-g514-hd.webp",
-  "video": ""
+  "video": "videos/mb-g514.mp4",
+  "description": {
+   "fr": "Trousse 2 compartiments avec partie haute transparente : double rangement pratique.",
+   "ar": "حقيبة زينة بقسمين مع جزء علوي شفاف: تخزين مزدوج وعملي."
+  }
  },
  {
   "id": "mb-g518",
@@ -749,15 +785,19 @@
    "ar": "حقيبة أدوات الزينة 4 قطع"
   },
   "color": {
-   "fr": "Bordeaux imprimé",
-   "ar": "عنابي مطبوع"
+   "fr": "Rose imprimé",
+   "ar": "وردي مطبوع"
   },
   "price": [
    1100
   ],
   "image": "images/produits/mb-g518.webp",
   "imageHd": "images/produits/mb-g518-hd.webp",
-  "video": ""
+  "video": "videos/mb-g518.mp4",
+  "description": {
+   "fr": "Pack 4 pièces : un grand sac transparent fumé et 3 trousses assorties.",
+   "ar": "مجموعة من 4 قطع: حقيبة شفافة مدخنة كبيرة و3 حقائب زينة متناسقة."
+  }
  },
  {
   "id": "mb-380",
@@ -769,15 +809,19 @@
    "ar": "حقيبة أدوات الزينة 3 قطع"
   },
   "color": {
-   "fr": "Blanc multicolore",
-   "ar": "أبيض متعدد الألوان"
+   "fr": "Blanc imprimé / rose",
+   "ar": "أبيض مطبوع / وردي"
   },
   "price": [
    1200
   ],
   "image": "images/produits/mb-380.webp",
   "imageHd": "images/produits/mb-380-hd.webp",
-  "video": ""
+  "video": "videos/mb-380.mp4",
+  "description": {
+   "fr": "Pack 3 pièces : un sac transparent et 2 trousses assorties.",
+   "ar": "مجموعة من 3 قطع: حقيبة شفافة وحقيبتا زينة متناسقتان."
+  }
  },
  {
   "id": "mb-041",
@@ -789,15 +833,19 @@
    "ar": "حقيبة أدوات الزينة"
   },
   "color": {
-   "fr": "Rose transparent (motif chat)",
-   "ar": "وردي شفاف (رسمة قطة)"
+   "fr": "Rose transparent",
+   "ar": "وردي شفاف"
   },
   "price": [
    450
   ],
   "image": "images/produits/mb-041.webp",
   "imageHd": "images/produits/mb-041-hd.webp",
-  "video": ""
+  "video": "videos/mb-041.mp4",
+  "description": {
+   "fr": "Trousse demi-lune avec face transparente et design mignon.",
+   "ar": "حقيبة زينة نصف دائرية بواجهة شفافة وتصميم لطيف."
+  }
  },
  {
   "id": "mb-379",
@@ -809,15 +857,19 @@
    "ar": "حقيبة أدوات الزينة 2 قطع"
   },
   "color": {
-   "fr": "Rayé rose / blanc",
-   "ar": "مخطط وردي / أبيض"
+   "fr": "Rayé rose / noir",
+   "ar": "مخطط وردي / أسود"
   },
   "price": [
    850
   ],
   "image": "images/produits/mb-379.webp",
   "imageHd": "images/produits/mb-379-hd.webp",
-  "video": ""
+  "video": "videos/mb-379.mp4",
+  "description": {
+   "fr": "Pack 2 pièces : un sac transparent et une trousse rayée.",
+   "ar": "مجموعة من قطعتين: حقيبة شفافة وحقيبة زينة مخططة."
+  }
  },
  {
   "id": "mb-7053",
@@ -849,15 +901,19 @@
    "ar": "حقيبة تسوق (كاباس) 2 قطع للنساء"
   },
   "color": {
-   "fr": "Rayé rose",
-   "ar": "مخطط وردي"
+   "fr": "Blanc imprimé / rose",
+   "ar": "أبيض مطبوع / وردي"
   },
   "price": [
    1400
   ],
   "image": "images/produits/mb-2043.webp",
   "imageHd": "images/produits/mb-2043-hd.webp",
-  "video": ""
+  "video": "videos/mb-2043.mp4",
+  "description": {
+   "fr": "Grand sac imprimé avec 2 anses, idéal pour le voyage ou le sport.",
+   "ar": "حقيبة كبيرة مطبوعة بمقبضين، مثالية للسفر أو الرياضة."
+  }
  },
  {
   "id": "mb-2042",
@@ -869,15 +925,19 @@
    "ar": "حقيبة تسوق (كاباس) للنساء"
   },
   "color": {
-   "fr": "Rayé rose / blanc",
-   "ar": "مخطط وردي / أبيض"
+   "fr": "Rayé rose",
+   "ar": "مخطط وردي"
   },
   "price": [
    1400
   ],
   "image": "images/produits/mb-2042.webp",
   "imageHd": "images/produits/mb-2042-hd.webp",
-  "video": ""
+  "video": "videos/mb-2042.mp4",
+  "description": {
+   "fr": "Sac rayé avec 2 anses et poche avant.",
+   "ar": "حقيبة مخططة بمقبضين وجيب أمامي."
+  }
  },
  {
   "id": "mb-1018",
@@ -1100,7 +1160,11 @@
   ],
   "image": "images/produits/mb-2455.webp",
   "imageHd": "images/produits/mb-2455-hd.webp",
-  "video": ""
+  "video": "videos/mb-2455.mp4",
+  "description": {
+   "fr": "Sac à dos avec poche avant zippée et dos rembourré.",
+   "ar": "حقيبة ظهر بجيب أمامي بسحاب وظهر مبطن."
+  }
  },
  {
   "id": "mb-2467",
@@ -1120,7 +1184,11 @@
   ],
   "image": "images/produits/mb-2467.webp",
   "imageHd": "images/produits/mb-2467-hd.webp",
-  "video": ""
+  "video": "videos/mb-2467.mp4",
+  "description": {
+   "fr": "Sac à dos léger avec poche avant zippée.",
+   "ar": "حقيبة ظهر خفيفة بجيب أمامي بسحاب."
+  }
  },
  {
   "id": "mb-2021",
@@ -1140,7 +1208,11 @@
   ],
   "image": "images/produits/mb-2021.webp",
   "imageHd": "images/produits/mb-2021-hd.webp",
-  "video": ""
+  "video": "videos/mb-2021.mp4",
+  "description": {
+   "fr": "Sac à dos avec poche avant zippée et bretelles réglables.",
+   "ar": "حقيبة ظهر بجيب أمامي بسحاب وأحزمة قابلة للتعديل."
+  }
  },
  {
   "id": "mb-1230",
@@ -1160,7 +1232,7 @@
   ],
   "image": "images/produits/mb-1230.webp",
   "imageHd": "images/produits/mb-1230-hd.webp",
-  "video": "videos/cartable-black-star.mp4"
+  "video": ""
  },
  {
   "id": "mb-391-b",
@@ -1280,7 +1352,11 @@
   ],
   "image": "images/produits/mb-2033.webp",
   "imageHd": "images/produits/mb-2033-hd.webp",
-  "video": ""
+  "video": "videos/mb-2033.mp4",
+  "description": {
+   "fr": "Sac à dos avec poche zippée et grand logo Maria Bag.",
+   "ar": "حقيبة ظهر بجيب بسحاب وشعار Maria Bag كبير."
+  }
  },
  {
   "id": "mb-2029",
@@ -1295,10 +1371,16 @@
    "fr": "Bleu marine",
    "ar": "أزرق داكن"
   },
-  "price": [],
+  "price": [
+   1200
+  ],
   "image": "images/produits/mb-2029.webp",
   "imageHd": "images/produits/mb-2029-hd.webp",
-  "video": ""
+  "video": "videos/mb-2029.mp4",
+  "description": {
+   "fr": "Sac à dos léger avec poche zippée sur le devant.",
+   "ar": "حقيبة ظهر خفيفة بجيب أمامي بسحاب."
+  }
  },
  {
   "id": "mb-329",
@@ -1318,7 +1400,7 @@
   ],
   "image": "images/produits/mb-329.webp",
   "imageHd": "images/produits/mb-329-hd.webp",
-  "video": "videos/cabas-classique.mp4"
+  "video": ""
  },
  {
   "id": "mb-2020-1",
@@ -1336,7 +1418,7 @@
   "price": [],
   "image": "images/produits/mb-2020-1.webp",
   "imageHd": "images/produits/mb-2020-1-hd.webp",
-  "video": "videos/cabas-classique.mp4"
+  "video": ""
  },
  {
   "id": "mb-069",
@@ -1396,7 +1478,7 @@
   ],
   "image": "images/produits/mb-335-m71.webp",
   "imageHd": "images/produits/mb-335-m71-hd.webp",
-  "video": "videos/cartable-black-star.mp4"
+  "video": ""
  },
  {
   "id": "mb-1033",
@@ -1416,7 +1498,7 @@
   ],
   "image": "images/produits/mb-1033.webp",
   "imageHd": "images/produits/mb-1033-hd.webp",
-  "video": "videos/cartable-mb-1032-335.mp4"
+  "video": ""
  },
  {
   "id": "mb-629",
@@ -1612,7 +1694,7 @@
   ],
   "image": "images/produits/mb-337.webp",
   "imageHd": "images/produits/mb-337-hd.webp",
-  "video": "videos/cartable-black-star.mp4"
+  "video": ""
  },
  {
   "id": "mb-378",
@@ -1624,15 +1706,19 @@
    "ar": "حقيبة أدوات الزينة"
   },
   "color": {
-   "fr": "Rose / blanc",
-   "ar": "وردي / أبيض"
+   "fr": "Rayé rose / blanc",
+   "ar": "مخطط وردي / أبيض"
   },
   "price": [
    650
   ],
   "image": "images/produits/mb-378.webp",
   "imageHd": "images/produits/mb-378-hd.webp",
-  "video": ""
+  "video": "videos/mb-378.mp4",
+  "description": {
+   "fr": "Trousse rayée avec deux anses, pratique à porter.",
+   "ar": "حقيبة مخططة بمقبضين، سهلة الحمل."
+  }
  },
  {
   "id": "mb-084",
@@ -2048,7 +2134,7 @@
   "price": [],
   "image": "images/produits/mb-1032.webp",
   "imageHd": "images/produits/mb-1032-hd.webp",
-  "video": "videos/cartable-mb-1032-335.mp4"
+  "video": ""
  },
  {
   "id": "mb-1016",
@@ -2066,7 +2152,7 @@
   "price": [],
   "image": "images/produits/mb-1016.webp",
   "imageHd": "images/produits/mb-1016-hd.webp",
-  "video": "videos/sac-a-dos-mb-1016.mp4"
+  "video": ""
  },
  {
   "id": "mb-335-1",
@@ -2084,6 +2170,126 @@
   "price": [],
   "image": "images/produits/mb-335-1.webp",
   "imageHd": "images/produits/mb-335-1-hd.webp",
-  "video": "videos/cartable-black-star.mp4"
+  "video": ""
+ },
+ {
+  "id": "mb-345-2",
+  "ref": "MB-345-2",
+  "model": 950,
+  "category": "trousse",
+  "name": {
+   "fr": "Pack trousses transparent",
+   "ar": "مجموعة حقائب زينة شفافة"
+  },
+  "color": {
+   "fr": "Blanc imprimé / rose",
+   "ar": "أبيض مطبوع / وردي"
+  },
+  "price": [
+   1300
+  ],
+  "image": "images/produits/mb-345-2.webp",
+  "imageHd": "images/produits/mb-345-2-hd.webp",
+  "video": "videos/mb-345-2.mp4",
+  "description": {
+   "fr": "Pack complet : sac transparent, vanity 2 étages et trousses zippées assorties.",
+   "ar": "مجموعة كاملة: حقيبة شفافة، حقيبة زينة بطابقين وحقائب صغيرة بسحاب."
+  }
+ },
+ {
+  "id": "mb-2032",
+  "ref": "MB-2032",
+  "model": 951,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette rayée",
+   "ar": "حقيبة أدوات زينة مخططة"
+  },
+  "color": {
+   "fr": "Rayé rose / noir",
+   "ar": "مخطط وردي / أسود"
+  },
+  "price": [
+   650
+  ],
+  "image": "images/produits/mb-2032.webp",
+  "imageHd": "images/produits/mb-2032-hd.webp",
+  "video": "videos/mb-2032.mp4",
+  "description": {
+   "fr": "Trousse de toilette rayée avec poche avant. Pratique et chic.",
+   "ar": "حقيبة أدوات زينة مخططة بجيب أمامي. عملية وأنيقة."
+  }
+ },
+ {
+  "id": "mb-0419",
+  "ref": "MB-0419",
+  "model": 952,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos multi-poches",
+   "ar": "حقيبة ظهر متعددة الجيوب"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1900
+  ],
+  "image": "images/produits/mb-0419.webp",
+  "imageHd": "images/produits/mb-0419-hd.webp",
+  "video": "videos/mb-0419.mp4",
+  "description": {
+   "fr": "Sac à dos multi-poches, idéal pour l'école, le travail ou le voyage.",
+   "ar": "حقيبة ظهر متعددة الجيوب، مثالية للدراسة أو العمل أو السفر."
+  }
+ },
+ {
+  "id": "mb-2401",
+  "ref": "MB-2401",
+  "model": 953,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos noir",
+   "ar": "حقيبة ظهر سوداء"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-2401.webp",
+  "imageHd": "images/produits/mb-2401-hd.webp",
+  "video": "videos/mb-2401.mp4",
+  "description": {
+   "fr": "Sac à dos avec poches latérales et logo Maria Bag.",
+   "ar": "حقيبة ظهر بجيوب جانبية وشعار Maria Bag."
+  }
+ },
+ {
+  "id": "mb-sport-2026-gm",
+  "ref": "MB SPORT 2026 GM",
+  "model": 954,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport MB SPORT",
+   "ar": "حقيبة رياضية MB SPORT"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   2000
+  ],
+  "image": "images/produits/mb-sport-2026-gm.webp",
+  "imageHd": "images/produits/mb-sport-2026-gm-hd.webp",
+  "video": "videos/mb-sport-2026-gm.mp4",
+  "description": {
+   "fr": "Sac de sport grand modèle de la collection MB SPORT, avec poches zippées.",
+   "ar": "حقيبة رياضية مقاس كبير من مجموعة MB SPORT، بجيوب بسحاب."
+  }
  }
 ]
