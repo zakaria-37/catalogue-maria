@@ -116,6 +116,9 @@
     return m && m[1];
   }
 
+  const MUTED_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>';
+  const SOUND_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+
   function mediaHtml(p) {
     const img = esc(p.imageHd || p.image);
     if (!p.video) {
@@ -126,7 +129,8 @@
       return `<div class="media media-yt" data-yt="${yt}"><img src="${img}" alt="${esc(p.ref)}">
         <button class="play" type="button" aria-label="${T.playVideo}"><span>▶</span>${T.playVideo}</button></div>`;
     }
-    return `<div class="media media-video"><video src="${esc(p.video)}" poster="${img}" autoplay muted loop playsinline controls preload="metadata"></video></div>`;
+    return `<div class="media media-video"><video src="${esc(p.video)}" poster="${img}" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+      <button class="sound" type="button" aria-label="Son" aria-pressed="false">${MUTED_ICON}</button></div>`;
   }
 
   async function product() {
@@ -172,6 +176,17 @@
       </section>
       <a class="btn-wa sticky-wa" href="${order}" target="_blank" rel="noopener">${WA_ICON}<span>${T.order}</span></a>`;
 
+    const vid = $(".media-video video");
+    if (vid) {
+      const btn = $(".media-video .sound");
+      const tryPlay = () => { const pr = vid.play(); if (pr) pr.catch(() => {}); };
+      tryPlay();
+      vid.addEventListener("click", () => vid.paused ? tryPlay() : vid.pause());
+      btn.addEventListener("click", () => {
+        vid.muted = !vid.muted; btn.innerHTML = vid.muted ? MUTED_ICON : SOUND_ICON;
+        btn.setAttribute("aria-pressed", String(!vid.muted)); tryPlay();
+      });
+    }
     const yt = $(".media-yt");
     if (yt) yt.addEventListener("click", () => {
       yt.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt.dataset.yt}?autoplay=1&mute=1&loop=1&playlist=${yt.dataset.yt}&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(p.ref)}"></iframe>`;
