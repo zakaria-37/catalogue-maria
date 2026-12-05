@@ -1,0 +1,80 @@
+# Catalogue Maria Bag : résumé du projet (pour reprendre dans une nouvelle session)
+
+## Liens
+
+- Site en ligne : https://catalogue-maria.onrender.com
+- Code (GitHub) : https://github.com/zakaria-37/catalogue-maria (branche `main`)
+- Hébergement : Render, site statique `catalogue-maria`. Chaque push sur `main` le redéploie en 1 à 2 minutes.
+- Site de la marque (référence pour le style) : https://mariabag.com
+
+## Le besoin
+
+Maria Bag est un fabricant algérien de bagagerie (sacs à dos, cartables, cabas, trousses…). La vente se fait uniquement en gros.
+Le catalogue en ligne sert pendant une foire de 9 jours. Les clients scannent un QR code, parcourent les modèles et regardent la vidéo d'un produit. Pour commander, ils écrivent au commercial sur WhatsApp.
+
+- Style : noir et blanc, classique et élégant, logo Maria Bag.
+- Langues : français et arabe (le site passe de gauche à droite en arabe).
+- WhatsApp du commercial : 0549 69 16 54, réglé dans `assets/js/config.js`.
+- Pas de base de données : tout le contenu est dans `data/products.json`.
+
+## État actuel (5 décembre 2026)
+
+- **105 modèles** avec leur référence, leur prix de gros, une photo sur fond blanc (miniature de 420 px et version HD de 1080 px) et un nom en français et en arabe. Ils sont rangés en 9 catégories : sac-a-dos, cartable, sac-a-main, cabas, trousse, isotherme, voyage, sacoche, secours.
+- 102 modèles viennent du PDF catalogue « cataaa (1).pdf ». Les 3 autres viennent de l'ancien site mariabag.com : MB-1032, MB-1016 et MB-335-1.
+- **18 produits ont une vidéo** (MP4 vertical 720p, de 2 à 4 Mo, dans `videos/`) :
+
+  | Vidéo | Produits |
+  |---|---|
+  | `cabas-classique.mp4` | MB-2024 GM / PM / MM, MB-329, MB-2020_1 |
+  | `sac-a-dos-mb-726.mp4` | MB-726 GM, MB-726 PM |
+  | `sac-a-dos-pc-mb-1226-3131.mp4` | MB-1226, MB-3131 |
+  | `cartable-mb-1032-335.mp4` | MB-1032, MB-335, MB-1033 |
+  | `cartable-black-star.mp4` | MB-5957, MB-337, MB-335 (marron, id `mb-335-m71`), MB-335-1, MB-1230 |
+  | `sac-a-dos-mb-1016.mp4` | MB-1016 |
+
+- La page produit montre la vidéo en format portrait. Elle démarre automatiquement, sans le son. Elle affiche aussi la référence, le prix et un bouton WhatsApp avec un message déjà rempli (référence, couleur, prix, lien du produit).
+- `qr.html` est la page à imprimer pour le stand : un grand QR code vers le catalogue et une étiquette avec QR code par produit.
+- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v3`), ce qui aide quand le réseau de la foire est faible.
+
+## Points en attente
+
+1. **Prix différents entre les vidéos et le catalogue** (le catalogue n'a pas été modifié) :
+   - MB-1226 et MB-3131 : 2 200 DA dans la vidéo, 2 000 DA dans le catalogue.
+   - Black Star : 950 DA dans la vidéo. Dans le catalogue, MB-337, MB-335 marron et MB-1230 sont à 850 DA.
+   - MB-726 PM : la vidéo annonce 1 800 DA (prix du grand modèle), le catalogue affiche 1 500 DA.
+   - MB-1016 : 1 000 DA dans la vidéo, « sur demande » dans le catalogue.
+2. **Numéro WhatsApp** : le site utilise le 0549 69 16 54. Le PDF indique aussi le 0550 57 50 93. C'est au client de choisir.
+3. **Sans prix**, donc affichés « Prix de gros sur demande » (choix du client) : MB-2029, MB-2020_1, MB-095, MB-078, MB-2468, MB-1032, MB-1016, MB-335-1.
+4. Les photos de MB-1032, MB-1016 et MB-335-1 (venues de l'ancien site) ont encore un **fond noir**. Il faudrait les détourer en fond blanc comme les autres.
+5. D'autres vidéos sont à venir : le client envoie un fichier MP4 et on l'associe aux références concernées.
+
+## Méthodes de travail
+
+### Ajouter une vidéo
+
+ffmpeg n'est pas installé sur le PC. On utilise celui du paquet Python `imageio-ffmpeg` (`python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())"`).
+
+```
+ffmpeg -i "source.mp4" -vf "scale=720:-2" -c:v libx264 -crf 30 -preset slow -profile:v main -pix_fmt yuv420p -c:a aac -b:a 64k -ac 1 -movflags +faststart videos/nom.mp4
+```
+
+Utilisez `-crf 33` si le fichier dépasse 4 Mo. Ensuite, mettez `"video": "videos/nom.mp4"` dans les produits concernés de `data/products.json`, puis faites un commit et un push.
+Pour reconnaître les modèles, faites une planche de miniatures de la vidéo (`-vf "fps=1/3,scale=180:-2,tile=6x2"`) et comparez-la aux photos de `images/produits/`. Les vidéos affichent souvent la référence et le prix à l'écran.
+
+### Photos sur fond blanc (scripts dans `tools/`)
+
+- `cutout.py <dossier_images_pdf> <dossier_sortie> [pages]` détoure les photos avec rembg (modèle `isnet-general-use`) et supprime le logo doré du mur. Il produit des WebP sur fond blanc, en 1080 px et en 420 px.
+- `build_products.py <pages.json> <sortie.json>` lit le texte du PDF : références, prix, catégories, noms et couleurs en français et en arabe.
+- `merge.py <dossier_site>` copie les images dans `images/produits/` et écrit `data/products.json`.
+
+Les dépendances sont `pypdf`, `rembg`, `onnxruntime`, `pillow`, `numpy` et `scipy`. Lancez Python avec `-X utf8` sous Windows.
+
+### Tester en local
+
+```
+python -m http.server 8765
+```
+
+Lancez-la depuis le dossier du projet, puis ouvrez http://localhost:8765. Pour forcer la mise à jour du cache chez les visiteurs après une grosse modification, changez `VERSION` dans `sw.js`.
+
+Voir aussi `README.md` pour la structure des fichiers et le format d'un produit.
