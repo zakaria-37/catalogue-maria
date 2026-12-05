@@ -934,5 +934,29 @@
    "fr": "Sac isotherme thermique qui garde au chaud et au froid, avec poignée de transport, bandoulière réglable et logo Maria Bag.",
    "ar": "حقيبة حرارية تحافظ على الحرارة والبرودة، بمقبض للحمل وحزام كتف قابل للتعديل وشعار Maria Bag."
   }
+ },
+ {
+  "id": "mb-2042-1",
+  "ref": "MB-2042-1",
+  "model": 964,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage",
+   "ar": "حقيبة سفر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1200
+  ],
+  "image": "images/produits/mb-2042-1.webp",
+  "imageHd": "images/produits/mb-2042-1-hd.webp",
+  "video": "videos/mb-2042-1.mp4",
+  "description": {
+   "fr": "Sac de voyage en tissu noir, grande fermeture zippée, poche avant et poignées renforcées en simili cuir.",
+   "ar": "حقيبة سفر من القماش الأسود، بسحاب كبير وجيب أمامي ومقابض مدعّمة بالجلد الاصطناعي."
+  }
  }
 ]
