@@ -696,6 +696,30 @@
   }
  },
  {
+  "id": "mb-392-kaki",
+  "ref": "MB-392",
+  "model": 979,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Kaki",
+   "ar": "كاكي"
+  },
+  "price": [
+   500
+  ],
+  "image": "images/produits/mb-392-kaki.webp",
+  "imageHd": "images/produits/mb-392-kaki-hd.webp",
+  "video": "videos/mb-392-kaki.mp4",
+  "description": {
+   "fr": "Trousse de toilette en tissu texturé kaki, poche avant zippée, poignée latérale et logo Maria Bag. Existe aussi en bleu marine.",
+   "ar": "حقيبة أدوات زينة من القماش المنقوش بلون كاكي، بجيب أمامي بسحاب ومقبض جانبي وشعار Maria Bag. متوفرة أيضاً بالأزرق الداكن."
+  }
+ },
+ {
   "id": "mb-392-b",
   "ref": "MB-392 B",
   "model": 954,
