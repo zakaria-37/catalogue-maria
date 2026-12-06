@@ -864,6 +864,30 @@
   }
  },
  {
+  "id": "mb-026",
+  "ref": "MB-026",
+  "model": 972,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Nude",
+   "ar": "بيج وردي"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-026.webp",
+  "imageHd": "images/produits/mb-026-hd.webp",
+  "video": "videos/mb-026.mp4",
+  "description": {
+   "fr": "Trousse de toilette effet verni nude, liseré doré, double fermeture zippée et poignée dorée.",
+   "ar": "حقيبة أدوات زينة لامعة بلون بيج وردي، بحواف ذهبية وسحابين ومقبض ذهبي."
+  }
+ },
+ {
   "id": "mb-03",
   "ref": "MB03",
   "model": 960,
