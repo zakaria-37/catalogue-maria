@@ -888,6 +888,30 @@
   }
  },
  {
+  "id": "mb-029",
+  "ref": "MB-029",
+  "model": 973,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Marron et noir",
+   "ar": "بني وأسود"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-029.webp",
+  "imageHd": "images/produits/mb-029-hd.webp",
+  "video": "videos/mb-029.mp4",
+  "description": {
+   "fr": "Trousse de toilette à motif à carreaux marron et noir, façade transparente fumée, double fermeture zippée et poignée latérale.",
+   "ar": "حقيبة أدوات زينة بنقشة مربعات بني وأسود، بواجهة شفافة داكنة وسحابين ومقبض جانبي."
+  }
+ },
+ {
   "id": "mb-03",
   "ref": "MB03",
   "model": 960,
