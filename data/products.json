@@ -1056,6 +1056,30 @@
   }
  },
  {
+  "id": "mb-078",
+  "ref": "MB-078",
+  "model": 980,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse médicale",
+   "ar": "حقيبة أدوية"
+  },
+  "color": {
+   "fr": "Bleu pétrole",
+   "ar": "أزرق بترولي"
+  },
+  "price": [
+   700
+  ],
+  "image": "images/produits/mb-078.webp",
+  "imageHd": "images/produits/mb-078-hd.webp",
+  "video": "videos/mb-078.mp4",
+  "description": {
+   "fr": "Trousse organisateur de médicaments en tissu bleu pétrole, ouverture zippée intégrale et poignée de transport.",
+   "ar": "حقيبة لتنظيم الأدوية من القماش الأزرق البترولي، بسحاب كامل ومقبض للحمل."
+  }
+ },
+ {
   "id": "mb-03",
   "ref": "MB03",
   "model": 960,
