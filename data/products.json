@@ -624,30 +624,6 @@
   }
  },
  {
-  "id": "mb-sport-2026-gm",
-  "ref": "MB SPORT 2026 GM",
-  "model": 954,
-  "category": "voyage",
-  "name": {
-   "fr": "Sac de sport MB SPORT",
-   "ar": "حقيبة رياضية MB SPORT"
-  },
-  "color": {
-   "fr": "Noir",
-   "ar": "أسود"
-  },
-  "price": [
-   2000
-  ],
-  "image": "images/produits/mb-sport-2026-gm.webp",
-  "imageHd": "images/produits/mb-sport-2026-gm-hd.webp",
-  "video": "videos/mb-sport-2026-gm.mp4",
-  "description": {
-   "fr": "Sac de sport grand modèle de la collection MB SPORT, avec poches zippées.",
-   "ar": "حقيبة رياضية مقاس كبير من مجموعة MB SPORT، بجيوب بسحاب."
-  }
- },
- {
   "id": "mb-391",
   "ref": "MB-391",
   "model": 951,
