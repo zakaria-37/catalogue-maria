@@ -1080,6 +1080,102 @@
   }
  },
  {
+  "id": "mb-025",
+  "ref": "MB025",
+  "model": 981,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Beige",
+   "ar": "بيج"
+  },
+  "price": [
+   550
+  ],
+  "image": "images/produits/mb-025.webp",
+  "imageHd": "images/produits/mb-025-hd.webp",
+  "video": "videos/mb-025.mp4",
+  "description": {
+   "fr": "Trousse de toilette en simili cuir beige, liseré camel, fermeture zippée et poignée.",
+   "ar": "حقيبة أدوات زينة من الجلد الاصطناعي البيج، بحواف بلون الكراميل وسحاب ومقبض."
+  }
+ },
+ {
+  "id": "mb-024",
+  "ref": "MB024",
+  "model": 982,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Beige et camel",
+   "ar": "بيج وكراميل"
+  },
+  "price": [
+   700
+  ],
+  "image": "images/produits/mb-024.webp",
+  "imageHd": "images/produits/mb-024-hd.webp",
+  "video": "videos/mb-024.mp4",
+  "description": {
+   "fr": "Trousse de toilette cube avec façade transparente fumée, côtés beige, liseré et anses camel.",
+   "ar": "حقيبة أدوات زينة مكعبة بواجهة شفافة داكنة وجوانب بيج وحواف ومقابض بلون الكراميل."
+  }
+ },
+ {
+  "id": "mb-047",
+  "ref": "MB047",
+  "model": 983,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-047.webp",
+  "imageHd": "images/produits/mb-047-hd.webp",
+  "video": "videos/mb-047.mp4",
+  "description": {
+   "fr": "Trousse de toilette noire à motif à carreaux en relief, grande ouverture zippée, poche avant et poignée latérale.",
+   "ar": "حقيبة أدوات زينة سوداء بنقشة مربعات بارزة، بفتحة كبيرة بسحاب وجيب أمامي ومقبض جانبي."
+  }
+ },
+ {
+  "id": "mb-322-1",
+  "ref": "MB-322-1",
+  "model": 984,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   350
+  ],
+  "image": "images/produits/mb-322-1.webp",
+  "imageHd": "images/produits/mb-322-1-hd.webp",
+  "video": "videos/mb-322-1.mp4",
+  "description": {
+   "fr": "Trousse de toilette compacte en tissu noir texturé, grand logo Maria Bag, fermeture zippée et poignée latérale.",
+   "ar": "حقيبة أدوات زينة صغيرة من القماش الأسود المنقوش، بشعار Maria Bag كبير وسحاب ومقبض جانبي."
+  }
+ },
+ {
   "id": "mb-03",
   "ref": "MB03",
   "model": 960,
