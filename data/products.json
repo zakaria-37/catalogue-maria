@@ -912,6 +912,30 @@
   }
  },
  {
+  "id": "mb-475",
+  "ref": "MB-475",
+  "model": 974,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Doré",
+   "ar": "ذهبي"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-475.webp",
+  "imageHd": "images/produits/mb-475-hd.webp",
+  "video": "videos/mb-475.mp4",
+  "description": {
+   "fr": "Trousse de toilette métallisée dorée à motif à carreaux, deux anses dorées et tirette bijou cœur.",
+   "ar": "حقيبة أدوات زينة ذهبية لامعة بنقشة مربعات، بمقبضين ذهبيين وسحاب بتعليقة على شكل قلب."
+  }
+ },
+ {
   "id": "mb-03",
   "ref": "MB03",
   "model": 960,
