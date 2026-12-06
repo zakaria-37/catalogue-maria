@@ -936,6 +936,30 @@
   }
  },
  {
+  "id": "mb-035",
+  "ref": "MB-035",
+  "model": 975,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Écru et noir",
+   "ar": "أبيض كريمي وأسود"
+  },
+  "price": [
+   450
+  ],
+  "image": "images/produits/mb-035.webp",
+  "imageHd": "images/produits/mb-035-hd.webp",
+  "video": "videos/mb-035.mp4",
+  "description": {
+   "fr": "Trousse de toilette en simili cuir écru avec façade transparente fumée, liseré noir, fermeture zippée et deux anses.",
+   "ar": "حقيبة أدوات زينة من الجلد الاصطناعي بلون كريمي بواجهة شفافة داكنة وحواف سوداء وسحاب ومقبضين."
+  }
+ },
+ {
   "id": "mb-03",
   "ref": "MB03",
   "model": 960,
