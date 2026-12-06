@@ -245,7 +245,7 @@
   "model": 83,
   "category": "trousse",
   "name": {
-   "fr": "Sac de toilette",
+   "fr": "Trousse de toilette",
    "ar": "حقيبة أدوات الزينة"
   },
   "color": {
@@ -259,8 +259,8 @@
   "imageHd": "images/produits/mb-378-hd.webp",
   "video": "videos/mb-378.mp4",
   "description": {
-   "fr": "Trousse rayée avec deux anses, pratique à porter.",
-   "ar": "حقيبة مخططة بمقبضين، سهلة الحمل."
+   "fr": "Trousse de toilette à rayures rose et blanc, liseré noir, deux anses et tirette bijou cœur.",
+   "ar": "حقيبة أدوات زينة مخططة بالوردي والأبيض، بحواف سوداء ومقبضين وسحاب بتعليقة على شكل قلب."
   }
  },
  {
@@ -981,6 +981,30 @@
   "description": {
    "fr": "Trousse de toilette rose avec façade transparente fumée, liseré noir, fermeture zippée et deux anses.",
    "ar": "حقيبة أدوات زينة وردية بواجهة شفافة داكنة وحواف سوداء وسحاب ومقبضين."
+  }
+ },
+ {
+  "id": "mb-021",
+  "ref": "MB-021",
+  "model": 977,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse de toilette",
+   "ar": "حقيبة أدوات الزينة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   400
+  ],
+  "image": "images/produits/mb-021.webp",
+  "imageHd": "images/produits/mb-021-hd.webp",
+  "video": "videos/mb-021.mp4",
+  "description": {
+   "fr": "Trousse de toilette en simili cuir noir, liseré doré, fermeture zippée, deux anses et grand logo Maria Bag.",
+   "ar": "حقيبة أدوات زينة من الجلد الاصطناعي الأسود، بحواف ذهبية وسحاب ومقبضين وشعار Maria Bag كبير."
   }
  },
  {
