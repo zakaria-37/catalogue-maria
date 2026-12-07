@@ -1702,5 +1702,29 @@
   "image": "images/produits/mb-377.webp",
   "imageHd": "images/produits/mb-377-hd.webp",
   "video": "videos/mb-377.mp4"
+ },
+ {
+  "ref": "MB2026-1",
+  "model": 997,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac multifonction porte-costume",
+   "ar": "حقيبة متعددة الاستعمالات لحمل البدلة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   2700
+  ],
+  "description": {
+   "fr": "Sac de voyage 2 en 1 en simili cuir noir : il se déplie en housse à costume avec poche intérieure zippée. Compartiment chaussures séparé sur le côté, poche avant zippée, poignées et anneaux pour bandoulière.",
+   "ar": "حقيبة سفر 2 في 1 من الجلد الصناعي الأسود تتحول إلى غطاء لحمل البدلة مع جيب داخلي بسحاب. فيها جيب جانبي منفصل للأحذية وجيب أمامي بسحاب ومقابض وحلقات لحزام الكتف."
+  },
+  "id": "mb-2026-1",
+  "image": "images/produits/mb-2026-1.webp",
+  "imageHd": "images/produits/mb-2026-1-hd.webp",
+  "video": "videos/mb-2026-1.mp4"
  }
 ]
