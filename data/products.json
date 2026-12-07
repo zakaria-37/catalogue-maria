@@ -1486,5 +1486,29 @@
    "fr": "Sac de voyage petit modèle Maria Bag, poche avant zippée à bande rose, poches latérales et deux anses.",
    "ar": "حقيبة سفر مقاس صغير Maria Bag، بجيب أمامي بسحاب بشريط وردي وجيوب جانبية ومقبضين."
   }
+ },
+ {
+  "id": "mb-1033",
+  "ref": "MB1033",
+  "model": 988,
+  "category": "sacoche",
+  "name": {
+   "fr": "Sacoche ordinateur",
+   "ar": "حقيبة حاسوب"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1400
+  ],
+  "image": "images/produits/mb-1033.webp",
+  "imageHd": "images/produits/mb-1033-hd.webp",
+  "video": "videos/mb-1033.mp4",
+  "description": {
+   "fr": "Sacoche pour PC portable en tissu bleu marine, grand compartiment zippé, poche avant, poignées, bandoulière réglable et passant valise au dos.",
+   "ar": "حقيبة للحاسوب المحمول من القماش الأزرق الداكن، بجيب رئيسي كبير بسحاب وجيب أمامي ومقابض وحزام كتف قابل للتعديل وحزام خلفي للتثبيت على الحقيبة."
+  }
  }
 ]
