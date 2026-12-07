@@ -30,7 +30,7 @@ Le catalogue en ligne sert pendant une foire de 9 jours. Les clients scannent un
 - Chaque page produit affiche : « Ce modèle existe aussi en d'autres couleurs » (texte `otherColors` dans `assets/js/config.js`).
 - La page produit montre la vidéo en format portrait. Elle démarre automatiquement, sans le son. Elle affiche aussi la référence, le prix et un bouton WhatsApp avec un message déjà rempli (référence, couleur, prix, lien du produit).
 - `qr.html` est la page à imprimer pour le stand : un grand QR code vers le catalogue et une étiquette avec QR code par produit.
-- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v37`), ce qui aide quand le réseau de la foire est faible.
+- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v38`), ce qui aide quand le réseau de la foire est faible.
 
 ## Points en attente
 
@@ -80,3 +80,5 @@ Voir aussi `README.md` pour la structure des fichiers et le format d'un produit.
 - Ouverture de 4 s à la première visite de chaque session : l’insigne Maria Bag se dessine, le nom apparaît, puis « Catalogue officiel ». Un toucher la passe. Code dans `index.html` (`#splash`) et `style.css`.
 - Accueil structuré : en-tête (logo, Catalogue, langue) ; hero (titre, 2 boutons, chiffres clés, mosaïque de 4 produits) ; « Choisissez une gamme » (une tuile par catégorie, qui filtre le catalogue) ; catalogue (filtres, recherche, grille) ; bande noire « Commandez en 3 étapes » avec personnalisation, points de vente et WhatsApp ; pied de page.
 - Textes FR/AR dans `config.js`. Les produits de la mosaïque se changent dans `app.js` (liste `pick`).
+
+- Correction : les références 2021 et 2455 (sacs à dos, 1200 DA) étaient inversées ; photos, vidéos et descriptions échangées.
