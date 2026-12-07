@@ -1630,5 +1630,77 @@
   "image": "images/produits/mb-098.webp",
   "imageHd": "images/produits/mb-098-hd.webp",
   "video": "videos/mb-098.mp4"
+ },
+ {
+  "ref": "MB095",
+  "model": 994,
+  "category": "cabas",
+  "name": {
+   "fr": "Tote bag",
+   "ar": "حقيبة توت"
+  },
+  "color": {
+   "fr": "Beige",
+   "ar": "بيج"
+  },
+  "price": [
+   900
+  ],
+  "description": {
+   "fr": "Tote bag en tissu beige, poche avant zippée, poches latérales et deux anses épaule marron.",
+   "ar": "حقيبة توت من القماش البيج، بجيب أمامي بسحاب وجيوب جانبية ومقبضين بنيين للكتف."
+  },
+  "id": "mb-095",
+  "image": "images/produits/mb-095.webp",
+  "imageHd": "images/produits/mb-095-hd.webp",
+  "video": "videos/mb-095.mp4"
+ },
+ {
+  "ref": "MB094",
+  "model": 995,
+  "category": "cabas",
+  "name": {
+   "fr": "Tote bag",
+   "ar": "حقيبة توت"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   900
+  ],
+  "description": {
+   "fr": "Tote bag en tissu noir plissé, grand volume, poche avant zippée, poches latérales et deux anses épaule.",
+   "ar": "حقيبة توت من القماش الأسود المطوي، واسعة، بجيب أمامي بسحاب وجيوب جانبية ومقبضين للكتف."
+  },
+  "id": "mb-094",
+  "image": "images/produits/mb-094.webp",
+  "imageHd": "images/produits/mb-094-hd.webp",
+  "video": "videos/mb-094.mp4"
+ },
+ {
+  "ref": "MB377",
+  "model": 996,
+  "category": "trousse",
+  "name": {
+   "fr": "Trousse",
+   "ar": "محفظة"
+  },
+  "color": {
+   "fr": "Rayures rose et blanc",
+   "ar": "مخطط وردي وأبيض"
+  },
+  "price": [
+   350
+  ],
+  "description": {
+   "fr": "Trousse zippée à rayures rose et blanc en simili texturé, avec dragonne.",
+   "ar": "محفظة بسحاب مخططة بالوردي والأبيض من الجلد الصناعي المحبب، مع حلقة يد."
+  },
+  "id": "mb-377",
+  "image": "images/produits/mb-377.webp",
+  "imageHd": "images/produits/mb-377-hd.webp",
+  "video": "videos/mb-377.mp4"
  }
 ]
