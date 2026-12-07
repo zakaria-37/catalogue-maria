@@ -1606,5 +1606,29 @@
    "fr": "Sac cabas en tissu noir mat, grande poche avant zippée, poches latérales et deux anses épaule.",
    "ar": "حقيبة كابا من القماش الأسود المطفي، بجيب أمامي كبير بسحاب وجيوب جانبية ومقبضين للكتف."
   }
+ },
+ {
+  "ref": "MB098",
+  "model": 993,
+  "category": "cabas",
+  "name": {
+   "fr": "Tote bag",
+   "ar": "حقيبة توت"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   900
+  ],
+  "description": {
+   "fr": "Tote bag en tissu noir mat, deux poches avant zippées à fermetures dorées, poches latérales et deux anses épaule.",
+   "ar": "حقيبة توت من القماش الأسود المطفي، بجيبين أماميين بسحابات ذهبية وجيوب جانبية ومقبضين للكتف."
+  },
+  "id": "mb-098",
+  "image": "images/produits/mb-098.webp",
+  "imageHd": "images/produits/mb-098-hd.webp",
+  "video": "videos/mb-098.mp4"
  }
 ]
