@@ -1582,5 +1582,29 @@
    "fr": "Sacoche pour PC portable en tissu marron, grande ouverture zippée, poche avant, poignées et bandoulière réglable.",
    "ar": "حقيبة للحاسوب المحمول من القماش البني، بفتحة سحاب واسعة وجيب أمامي ومقابض وحزام كتف قابل للتعديل."
   }
+ },
+ {
+  "id": "mb-097",
+  "ref": "MB097",
+  "model": 992,
+  "category": "cabas",
+  "name": {
+   "fr": "Sac cabas",
+   "ar": "حقيبة كابا"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-097.webp",
+  "imageHd": "images/produits/mb-097-hd.webp",
+  "video": "videos/mb-097.mp4",
+  "description": {
+   "fr": "Sac cabas en tissu noir mat, grande poche avant zippée, poches latérales et deux anses épaule.",
+   "ar": "حقيبة كابا من القماش الأسود المطفي، بجيب أمامي كبير بسحاب وجيوب جانبية ومقبضين للكتف."
+  }
  }
 ]
