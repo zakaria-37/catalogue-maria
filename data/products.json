@@ -1510,5 +1510,29 @@
    "fr": "Sacoche pour PC portable en tissu bleu marine, grand compartiment zippé, poche avant, poignées, bandoulière réglable et passant valise au dos.",
    "ar": "حقيبة للحاسوب المحمول من القماش الأزرق الداكن، بجيب رئيسي كبير بسحاب وجيب أمامي ومقابض وحزام كتف قابل للتعديل وحزام خلفي للتثبيت على الحقيبة."
   }
+ },
+ {
+  "id": "mb-5957",
+  "ref": "MB5957",
+  "model": 989,
+  "category": "sacoche",
+  "name": {
+   "fr": "Sacoche ordinateur",
+   "ar": "حقيبة حاسوب"
+  },
+  "color": {
+   "fr": "Bleu jean",
+   "ar": "أزرق جينز"
+  },
+  "price": [
+   950
+  ],
+  "image": "images/produits/mb-5957.webp",
+  "imageHd": "images/produits/mb-5957-hd.webp",
+  "video": "videos/mb-5957.mp4",
+  "description": {
+   "fr": "Sacoche fine pour PC portable en tissu chiné bleu jean, ouverture zippée intégrale, poche avant, poignées et bandoulière réglable.",
+   "ar": "حقيبة رفيعة للحاسوب المحمول من القماش الأزرق الجينز، بسحاب كامل وجيب أمامي ومقابض وحزام كتف قابل للتعديل."
+  }
  }
 ]
