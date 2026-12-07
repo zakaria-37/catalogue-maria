@@ -1534,5 +1534,29 @@
    "fr": "Sacoche fine pour PC portable en tissu chiné bleu jean, ouverture zippée intégrale, poche avant, poignées et bandoulière réglable.",
    "ar": "حقيبة رفيعة للحاسوب المحمول من القماش الأزرق الجينز، بسحاب كامل وجيب أمامي ومقابض وحزام كتف قابل للتعديل."
   }
+ },
+ {
+  "id": "mb-337",
+  "ref": "MB337",
+  "model": 990,
+  "category": "sacoche",
+  "name": {
+   "fr": "Sacoche ordinateur",
+   "ar": "حقيبة حاسوب"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-337.webp",
+  "imageHd": "images/produits/mb-337-hd.webp",
+  "video": "videos/mb-337.mp4",
+  "description": {
+   "fr": "Sacoche pour PC portable en tissu noir, grande ouverture zippée, poche avant verticale zippée, poignées, sangle de fixation valise et bandoulière réglable.",
+   "ar": "حقيبة للحاسوب المحمول من القماش الأسود، بفتحة سحاب واسعة وجيب أمامي عمودي بسحاب ومقابض وحزام تثبيت على الحقيبة وحزام كتف قابل للتعديل."
+  }
  }
 ]
