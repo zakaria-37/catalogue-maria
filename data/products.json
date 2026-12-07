@@ -1558,5 +1558,29 @@
    "fr": "Sacoche pour PC portable en tissu noir, grande ouverture zippée, poche avant verticale zippée, poignées, sangle de fixation valise et bandoulière réglable.",
    "ar": "حقيبة للحاسوب المحمول من القماش الأسود، بفتحة سحاب واسعة وجيب أمامي عمودي بسحاب ومقابض وحزام تثبيت على الحقيبة وحزام كتف قابل للتعديل."
   }
+ },
+ {
+  "id": "mb-335",
+  "ref": "MB335",
+  "model": 991,
+  "category": "sacoche",
+  "name": {
+   "fr": "Sacoche ordinateur",
+   "ar": "حقيبة حاسوب"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   850
+  ],
+  "image": "images/produits/mb-335.webp",
+  "imageHd": "images/produits/mb-335-hd.webp",
+  "video": "videos/mb-335.mp4",
+  "description": {
+   "fr": "Sacoche pour PC portable en tissu marron, grande ouverture zippée, poche avant, poignées et bandoulière réglable.",
+   "ar": "حقيبة للحاسوب المحمول من القماش البني، بفتحة سحاب واسعة وجيب أمامي ومقابض وحزام كتف قابل للتعديل."
+  }
  }
 ]
