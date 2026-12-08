@@ -1726,5 +1726,247 @@
   "image": "images/produits/mb-2026-1.webp",
   "imageHd": "images/produits/mb-2026-1-hd.webp",
   "video": "videos/mb-2026-1.mp4"
+ },
+ {
+  "ref": "MB-053-L3",
+  "model": 998,
+  "category": "trousse",
+  "name": {
+   "fr": "Set 3 trousses de toilette",
+   "ar": "طقم 3 محافظ للزينة"
+  },
+  "color": {
+   "fr": "Camel",
+   "ar": "كاميل"
+  },
+  "price": [
+   120,
+   170,
+   220
+  ],
+  "description": {
+   "fr": "Set de 3 trousses de toilette demi-lune en simili cuir grainé camel, fermeture zippée. Trois tailles : petite 120 DA, moyenne 170 DA, grande 220 DA.",
+   "ar": "طقم 3 محافظ للزينة نصف دائرية من الجلد الصناعي المحبب بلون الكاميل، بسحاب. ثلاثة مقاسات: صغير 120 دج، متوسط 170 دج، كبير 220 دج."
+  },
+  "id": "mb-053-l3",
+  "image": "images/produits/mb-053-l3.webp",
+  "imageHd": "images/produits/mb-053-l3-hd.webp",
+  "video": "videos/mb-053-l3.mp4"
+ },
+ {
+  "ref": "MB091",
+  "model": 999,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Bordeaux et doré",
+   "ar": "عنابي وذهبي"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-091",
+  "image": "images/produits/mb-091.webp",
+  "imageHd": "images/produits/mb-091-hd.webp",
+  "video": "videos/mb-091.mp4"
+ },
+ {
+  "ref": "MB087",
+  "model": 1000,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Gris et noir",
+   "ar": "رمادي وأسود"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-087",
+  "image": "images/produits/mb-087.webp",
+  "imageHd": "images/produits/mb-087-hd.webp",
+  "video": "videos/mb-087.mp4"
+ },
+ {
+  "ref": "MB085",
+  "model": 1001,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Bordeaux",
+   "ar": "عنابي"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-085",
+  "image": "images/produits/mb-085.webp",
+  "imageHd": "images/produits/mb-085-hd.webp",
+  "video": "videos/mb-085.mp4"
+ },
+ {
+  "ref": "MB103",
+  "model": 1002,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Toile et bordeaux",
+   "ar": "قماش وعنابي"
+  },
+  "price": [
+   800
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-103",
+  "image": "images/produits/mb-103.webp",
+  "imageHd": "images/produits/mb-103-hd.webp",
+  "video": "videos/mb-103.mp4"
+ },
+ {
+  "ref": "MB109",
+  "model": 1003,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Pochette",
+   "ar": "حقيبة صغيرة"
+  },
+  "color": {
+   "fr": "Beige verni",
+   "ar": "بيج لامع"
+  },
+  "price": [
+   800
+  ],
+  "description": {
+   "fr": "Pochette en simili cuir verni matelassé beige, avec bandoulière.",
+   "ar": "حقيبة صغيرة من الجلد الصناعي اللامع المبطن بلون البيج، مع حزام كتف."
+  },
+  "id": "mb-109",
+  "image": "images/produits/mb-109.webp",
+  "imageHd": "images/produits/mb-109-hd.webp",
+  "video": "videos/mb-109.mp4"
+ },
+ {
+  "ref": "MB090",
+  "model": 1004,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Crème",
+   "ar": "كريمي"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-090",
+  "image": "images/produits/mb-090.webp",
+  "imageHd": "images/produits/mb-090-hd.webp",
+  "video": "videos/mb-090.mp4"
+ },
+ {
+  "ref": "MB092",
+  "model": 1005,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-092",
+  "image": "images/produits/mb-092.webp",
+  "imageHd": "images/produits/mb-092-hd.webp",
+  "video": "videos/mb-092.mp4"
+ },
+ {
+  "ref": "MB101",
+  "model": 1006,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Beige et noir verni",
+   "ar": "بيج وأسود لامع"
+  },
+  "price": [
+   800
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-101",
+  "image": "images/produits/mb-101.webp",
+  "imageHd": "images/produits/mb-101-hd.webp",
+  "video": "videos/mb-101.mp4"
+ },
+ {
+  "ref": "MB089",
+  "model": 1007,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Toile et noir",
+   "ar": "قماش وأسود"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat, finitions dorées, anse et bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء وتفاصيل ذهبية، مع مقبض وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-089",
+  "image": "images/produits/mb-089.webp",
+  "imageHd": "images/produits/mb-089-hd.webp",
+  "video": "videos/mb-089.mp4"
  }
 ]
