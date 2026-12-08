@@ -1992,5 +1992,29 @@
   "image": "images/produits/mb-084.webp",
   "imageHd": "images/produits/mb-084-hd.webp",
   "video": "videos/mb-084.mp4"
+ },
+ {
+  "ref": "MB086",
+  "model": 1009,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Noir et gris",
+   "ar": "أسود ورمادي"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat noir et toile grise, fermoir tournant doré, bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء أسود وقماش رمادي، بقفل دوار ذهبي وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-086",
+  "image": "images/produits/mb-086.webp",
+  "imageHd": "images/produits/mb-086-hd.webp",
+  "video": "videos/mb-086.mp4"
  }
 ]
