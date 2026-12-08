@@ -1968,5 +1968,29 @@
   "image": "images/produits/mb-089.webp",
   "imageHd": "images/produits/mb-089-hd.webp",
   "video": "videos/mb-089.mp4"
+ },
+ {
+  "ref": "MB084",
+  "model": 1008,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac à main",
+   "ar": "حقيبة يد"
+  },
+  "color": {
+   "fr": "Camel verni",
+   "ar": "كاميل لامع"
+  },
+  "price": [
+   780
+  ],
+  "description": {
+   "fr": "Sac à main à rabat en simili cuir verni camel, sangle décorative à fermoir doré, bandoulière réglable.",
+   "ar": "حقيبة يد بغطاء من الجلد الصناعي اللامع بلون الكاميل، مع حزام زخرفي بقفل ذهبي وحزام كتف قابل للتعديل."
+  },
+  "id": "mb-084",
+  "image": "images/produits/mb-084.webp",
+  "imageHd": "images/produits/mb-084-hd.webp",
+  "video": "videos/mb-084.mp4"
  }
 ]
