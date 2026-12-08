@@ -2016,5 +2016,29 @@
   "image": "images/produits/mb-086.webp",
   "imageHd": "images/produits/mb-086-hd.webp",
   "video": "videos/mb-086.mp4"
+ },
+ {
+  "ref": "MB096",
+  "model": 1010,
+  "category": "cabas",
+  "name": {
+   "fr": "Sac cabas",
+   "ar": "حقيبة كابا"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   750
+  ],
+  "description": {
+   "fr": "Sac cabas en simili cuir noir souple, rabat à pression, deux longues anses épaule.",
+   "ar": "حقيبة كابا من الجلد الصناعي الأسود الناعم، بغطاء بكبسة ومقبضين طويلين للكتف."
+  },
+  "id": "mb-096",
+  "image": "images/produits/mb-096.webp",
+  "imageHd": "images/produits/mb-096-hd.webp",
+  "video": "videos/mb-096.mp4"
  }
 ]
