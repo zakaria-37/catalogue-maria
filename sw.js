@@ -1,6 +1,6 @@
 // Cache hors ligne : le catalogue reste consultable même si le réseau de la foire est faible.
 // Changez la version à chaque grosse mise à jour pour forcer le rafraîchissement.
-const VERSION = "mb-v53";
+const VERSION = "mb-v54";
 const CORE = [
   "./", "index.html", "produit.html",
   "assets/css/style.css", "assets/js/config.js", "assets/js/app.js",
