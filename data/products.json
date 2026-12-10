@@ -2040,5 +2040,29 @@
   "image": "images/produits/mb-096.webp",
   "imageHd": "images/produits/mb-096-hd.webp",
   "video": "videos/mb-096.mp4"
+ },
+ {
+  "ref": "AD27",
+  "model": 1011,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac femme effet croco",
+   "ar": "حقيبة نسائية بنقشة التمساح"
+  },
+  "color": {
+   "fr": "Marron",
+   "ar": "بني"
+  },
+  "price": [
+   2200
+  ],
+  "description": {
+   "fr": "Grand sac femme en simili cuir effet croco marron : grand volume, compartiment PC portable, poche avant et rabats à boutons pression, anses épaule et bandoulière réglable incluse.",
+   "ar": "حقيبة نسائية كبيرة من الجلد الصناعي بنقشة التمساح باللون البني: واسعة، مع جيب للحاسوب المحمول وجيب أمامي وأغطية بأزرار كبس، ومقابض للكتف وحزام كتف قابل للتعديل."
+  },
+  "id": "ad27",
+  "image": "images/produits/ad27.webp",
+  "imageHd": "images/produits/ad27-hd.webp",
+  "video": "videos/ad27.mp4"
  }
 ]
