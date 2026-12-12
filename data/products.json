@@ -2020,10 +2020,10 @@
  {
   "ref": "MB096",
   "model": 1010,
-  "category": "cabas",
+  "category": "sac-a-main",
   "name": {
-   "fr": "Sac cabas",
-   "ar": "حقيبة كابا"
+   "fr": "Sac femme",
+   "ar": "حقيبة نسائية"
   },
   "color": {
    "fr": "Noir",
@@ -2033,8 +2033,8 @@
    750
   ],
   "description": {
-   "fr": "Sac cabas en simili cuir noir souple, rabat à pression, deux longues anses épaule.",
-   "ar": "حقيبة كابا من الجلد الصناعي الأسود الناعم، بغطاء بكبسة ومقبضين طويلين للكتف."
+   "fr": "Sac femme en simili cuir noir souple, rabat à pression, deux longues anses épaule.",
+   "ar": "حقيبة نسائية من الجلد الصناعي الأسود الناعم، بغطاء بكبسة ومقبضين طويلين للكتف."
   },
   "id": "mb-096",
   "image": "images/produits/mb-096.webp",
