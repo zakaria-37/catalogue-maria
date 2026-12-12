@@ -30,7 +30,7 @@ Le catalogue en ligne sert pendant une foire de 9 jours. Les clients scannent un
 - Chaque page produit affiche : « Ce modèle existe aussi en d'autres couleurs » (texte `otherColors` dans `assets/js/config.js`).
 - La page produit montre la vidéo en format portrait. Elle démarre automatiquement, sans le son. Elle affiche aussi la référence, le prix et un bouton WhatsApp avec un message déjà rempli (référence, couleur, prix, lien du produit).
 - `qr.html` est la page à imprimer pour le stand : un grand QR code vers le catalogue et une étiquette avec QR code par produit.
-- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v57`), ce qui aide quand le réseau de la foire est faible.
+- Le site garde le catalogue en cache hors ligne (`sw.js`, version `mb-v58`), ce qui aide quand le réseau de la foire est faible.
 
 ## Points en attente
 
