@@ -21,7 +21,8 @@
   "description": {
    "fr": "Pack 5 pièces : un sac transparent et des trousses assorties. Idéal pour ranger le maquillage et les accessoires.",
    "ar": "مجموعة من 5 قطع: حقيبة شفافة مع حقائب زينة متناسقة. مثالية لترتيب أدوات التجميل والإكسسوارات."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-g515",
@@ -45,7 +46,8 @@
   "description": {
    "fr": "Pack 5 pièces : un grand sac transparent avec un vanity et 3 trousses assorties.",
    "ar": "مجموعة من 5 قطع: حقيبة شفافة كبيرة مع حقيبة زينة و3 حقائب صغيرة متناسقة."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-345-2",
@@ -69,7 +71,8 @@
   "description": {
    "fr": "Pack complet : sac transparent, vanity 2 étages et trousses zippées assorties.",
    "ar": "مجموعة كاملة: حقيبة شفافة، حقيبة زينة بطابقين وحقائب صغيرة بسحاب."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-g518",
@@ -93,7 +96,8 @@
   "description": {
    "fr": "Pack 4 pièces : un grand sac transparent fumé et 3 trousses assorties.",
    "ar": "مجموعة من 4 قطع: حقيبة شفافة مدخنة كبيرة و3 حقائب زينة متناسقة."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-380",
@@ -117,7 +121,8 @@
   "description": {
    "fr": "Pack 3 pièces : un sac transparent et 2 trousses assorties.",
    "ar": "مجموعة من 3 قطع: حقيبة شفافة وحقيبتا زينة متناسقتان."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-379",
@@ -141,7 +146,8 @@
   "description": {
    "fr": "Pack 2 pièces : un sac transparent et une trousse rayée.",
    "ar": "مجموعة من قطعتين: حقيبة شفافة وحقيبة زينة مخططة."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-g514",
@@ -213,7 +219,8 @@
   "description": {
    "fr": "Trousse de toilette rayée avec poche avant. Pratique et chic.",
    "ar": "حقيبة أدوات زينة مخططة بجيب أمامي. عملية وأنيقة."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-027",
@@ -285,7 +292,8 @@
   "description": {
    "fr": "Sac rayé avec 2 anses et poche avant.",
    "ar": "حقيبة مخططة بمقبضين وجيب أمامي."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-2043",
@@ -309,7 +317,8 @@
   "description": {
    "fr": "Grand sac imprimé avec 2 anses, idéal pour le voyage ou le sport.",
    "ar": "حقيبة كبيرة مطبوعة بمقبضين، مثالية للسفر أو الرياضة."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-324",
@@ -333,7 +342,8 @@
   "description": {
    "fr": "Sac à dos avec poches zippées et grand logo Maria Bag.",
    "ar": "حقيبة ظهر بجيوب بسحاب وشعار Maria Bag كبير."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-0419",
@@ -357,7 +367,8 @@
   "description": {
    "fr": "Sac à dos multi-poches, idéal pour l'école, le travail ou le voyage.",
    "ar": "حقيبة ظهر متعددة الجيوب، مثالية للدراسة أو العمل أو السفر."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-726-gm",
@@ -381,7 +392,8 @@
   "description": {
    "fr": "Sac à dos grand modèle : bretelles réglables et grand rangement intérieur.",
    "ar": "حقيبة ظهر مقاس كبير: أحزمة قابلة للتعديل ومساحة داخلية كبيرة."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-726-pm",
@@ -405,7 +417,8 @@
   "description": {
    "fr": "Sac à dos petit modèle avec poche avant zippée.",
    "ar": "حقيبة ظهر مقاس صغير بجيب أمامي بسحاب."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-2455",
@@ -429,7 +442,8 @@
   "description": {
    "fr": "Sac à dos avec poche avant zippée et bretelles réglables.",
    "ar": "حقيبة ظهر بجيب أمامي بسحاب وأحزمة قابلة للتعديل."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-2029",
@@ -453,7 +467,8 @@
   "description": {
    "fr": "Sac à dos léger avec poche zippée sur le devant.",
    "ar": "حقيبة ظهر خفيفة بجيب أمامي بسحاب."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-2401",
@@ -477,7 +492,8 @@
   "description": {
    "fr": "Sac à dos avec poches latérales et logo Maria Bag.",
    "ar": "حقيبة ظهر بجيوب جانبية وشعار Maria Bag."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-2467",
@@ -501,7 +517,8 @@
   "description": {
    "fr": "Sac à dos léger avec poche avant zippée.",
    "ar": "حقيبة ظهر خفيفة بجيب أمامي بسحاب."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-1228",
@@ -525,7 +542,8 @@
   "description": {
    "fr": "Sac à dos multi-compartiments avec dos rembourré.",
    "ar": "حقيبة ظهر متعددة الأقسام بظهر مبطن."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-1226",
@@ -549,7 +567,8 @@
   "description": {
    "fr": "Sac à dos noir Maria Bag, plusieurs compartiments zippés, poches latérales et bretelles réglables.",
    "ar": "حقيبة ظهر سوداء Maria Bag، بعدة جيوب بسحاب وجيوب جانبية وأحزمة قابلة للتعديل."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-0626",
@@ -573,7 +592,8 @@
   "description": {
    "fr": "Sac à dos avec poche avant zippée et bretelles réglables.",
    "ar": "حقيبة ظهر بجيب أمامي بسحاب وأحزمة قابلة للتعديل."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-2021",
@@ -597,7 +617,8 @@
   "description": {
    "fr": "Sac à dos avec poche avant zippée et dos rembourré.",
    "ar": "حقيبة ظهر بجيب أمامي بسحاب وظهر مبطن."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-2033",
@@ -621,7 +642,8 @@
   "description": {
    "fr": "Sac à dos avec poche zippée et grand logo Maria Bag.",
    "ar": "حقيبة ظهر بجيب بسحاب وشعار Maria Bag كبير."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-391",
@@ -789,7 +811,8 @@
   "description": {
    "fr": "Trousse de toilette sobre, aspect cuir mat, avec fermeture zippée et poignée latérale.",
    "ar": "حقيبة أدوات زينة بتصميم بسيط وملمس جلدي مطفي، بسحاب ومقبض جانبي."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-410",
@@ -957,7 +980,8 @@
   "description": {
    "fr": "Trousse de toilette métallisée dorée à motif à carreaux, deux anses dorées et tirette bijou cœur.",
    "ar": "حقيبة أدوات زينة ذهبية لامعة بنقشة مربعات، بمقبضين ذهبيين وسحاب بتعليقة على شكل قلب."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-035",
@@ -1437,7 +1461,8 @@
   "description": {
    "fr": "Sac de sport MB SPORT en tissu noir, poches avant zippées, deux anses et bandoulière.",
    "ar": "حقيبة رياضية MB SPORT من القماش الأسود، بجيوب أمامية بسحاب ومقبضين وحزام كتف."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-1213",
@@ -1485,7 +1510,8 @@
   "description": {
    "fr": "Sac de voyage petit modèle Maria Bag, poche avant zippée à bande rose, poches latérales et deux anses.",
    "ar": "حقيبة سفر مقاس صغير Maria Bag، بجيب أمامي بسحاب بشريط وردي وجيوب جانبية ومقبضين."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-1033",
@@ -1509,7 +1535,8 @@
   "description": {
    "fr": "Sacoche pour PC portable en tissu bleu marine, grand compartiment zippé, poche avant, poignées, bandoulière réglable et passant valise au dos.",
    "ar": "حقيبة للحاسوب المحمول من القماش الأزرق الداكن، بجيب رئيسي كبير بسحاب وجيب أمامي ومقابض وحزام كتف قابل للتعديل وحزام خلفي للتثبيت على الحقيبة."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-5957",
@@ -1533,7 +1560,8 @@
   "description": {
    "fr": "Sacoche fine pour PC portable en tissu chiné bleu jean, ouverture zippée intégrale, poche avant, poignées et bandoulière réglable.",
    "ar": "حقيبة رفيعة للحاسوب المحمول من القماش الأزرق الجينز، بسحاب كامل وجيب أمامي ومقابض وحزام كتف قابل للتعديل."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-337",
@@ -1557,7 +1585,8 @@
   "description": {
    "fr": "Sacoche pour PC portable en tissu noir, grande ouverture zippée, poche avant verticale zippée, poignées, sangle de fixation valise et bandoulière réglable.",
    "ar": "حقيبة للحاسوب المحمول من القماش الأسود، بفتحة سحاب واسعة وجيب أمامي عمودي بسحاب ومقابض وحزام تثبيت على الحقيبة وحزام كتف قابل للتعديل."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-335",
@@ -1581,7 +1610,8 @@
   "description": {
    "fr": "Sacoche pour PC portable en tissu marron, grande ouverture zippée, poche avant, poignées et bandoulière réglable.",
    "ar": "حقيبة للحاسوب المحمول من القماش البني، بفتحة سحاب واسعة وجيب أمامي ومقابض وحزام كتف قابل للتعديل."
-  }
+  },
+  "promo": true
  },
  {
   "id": "mb-097",
@@ -1701,7 +1731,8 @@
   "id": "mb-377",
   "image": "images/produits/mb-377.webp",
   "imageHd": "images/produits/mb-377-hd.webp",
-  "video": "videos/mb-377.mp4"
+  "video": "videos/mb-377.mp4",
+  "promo": true
  },
  {
   "ref": "MB2026-1",
@@ -1725,7 +1756,8 @@
   "id": "mb-2026-1",
   "image": "images/produits/mb-2026-1.webp",
   "imageHd": "images/produits/mb-2026-1-hd.webp",
-  "video": "videos/mb-2026-1.mp4"
+  "video": "videos/mb-2026-1.mp4",
+  "promo": true
  },
  {
   "ref": "MB-053-L3",

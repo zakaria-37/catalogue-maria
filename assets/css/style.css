@@ -230,3 +230,14 @@ html[dir="rtl"] .tile-go { direction: rtl; }
   .tile-body { padding: 10px 12px 12px; }
   .tile-body strong { font-size: .98rem; }
 }
+
+/* Promotion foire */
+.badge-promo { position: absolute; top: 12px; inset-inline-start: 12px; background: #c41e2d; color: #fff; font-size: .7rem; font-weight: 800; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; }
+.card-promo { margin-top: 4px; color: #c41e2d; font-size: .78rem; font-weight: 700; }
+.chip[data-cat="promo"] { border-color: #c41e2d; color: #c41e2d; font-weight: 700; }
+.chip[data-cat="promo"].is-active { background: #c41e2d; color: #fff; }
+.promo-box { position: relative; border: 1.5px solid #c41e2d; border-radius: 14px; padding: 14px 16px; margin: 0 0 16px; background: #fff5f5; }
+.promo-box strong { display: block; color: #c41e2d; font-size: 1rem; margin-bottom: 6px; }
+.promo-box ul { margin: 0 0 6px; padding-inline-start: 18px; font-weight: 700; }
+.promo-box p { margin: 0; font-size: .85rem; color: var(--muted); }
+.promo-tag { position: absolute; top: -11px; inset-inline-end: 14px; background: #c41e2d; color: #fff; font-size: .68rem; font-weight: 800; letter-spacing: .08em; padding: 3px 9px; border-radius: 999px; }

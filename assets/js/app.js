@@ -70,12 +70,14 @@
         <div class="card-img">
           <img src="${esc(p.image)}" alt="${esc(p.nameLabel)} ${esc(p.ref)}" loading="lazy" width="420" height="420">
           ${p.video ? '<span class="badge-video" aria-hidden="true">▶</span>' : ""}
+          ${p.promo ? `<span class="badge-promo">${T.promoBadge}</span>` : ""}
         </div>
         <div class="card-body">
           <span class="card-cat">${esc(p.nameLabel)}</span>
           <span class="card-ref">${esc(p.ref)}</span>
           <span class="card-color">${esc(p.colorLabel)}</span>
           <span class="card-price">${p.priceLabel ? esc(p.priceLabel) : T.price}</span>
+          ${p.promo ? `<span class="card-promo">${T.promoShort}</span>` : ""}
         </div>
       </a>`;
   }
@@ -131,7 +133,8 @@
     });
 
     const filters = $("#filters");
-    filters.innerHTML = [["all", T.all], ...cats.map(c => [c, T.cats[c] || c])]
+    const hasPromo = products.some(p => p.promo);
+    filters.innerHTML = [["all", T.all], ...(hasPromo ? [["promo", T.promoChip]] : []), ...cats.map(c => [c, T.cats[c] || c])]
       .map(([k, l]) => `<button type="button" class="chip" data-cat="${k}">${l}</button>`).join("");
     filters.addEventListener("click", e => {
       const b = e.target.closest(".chip"); if (!b) return;
@@ -143,7 +146,7 @@
       filters.querySelectorAll(".chip").forEach(b => b.classList.toggle("is-active", b.dataset.cat === active));
       const q = search.value.trim().toLowerCase().replace(/\s+/g, "");
       const list = products.filter(p =>
-        (active === "all" || p.category === active) &&
+        (active === "all" || (active === "promo" ? p.promo : p.category === active)) &&
         (!q || (p.ref + p.nameLabel + p.catLabel + p.colorLabel + p.color.fr + (p.name ? p.name.fr : "")).toLowerCase().replace(/\s+/g, "").includes(q)));
       $("#count").textContent = T.models(list.length);
       $("#grid").innerHTML = list.length ? list.map(card).join("") : `<p class="empty">${T.noResult}</p>`;
@@ -204,6 +207,7 @@
             ${p.model && p.model < 900 ? `<div><dt>${T.model}</dt><dd>${p.model}</dd></div>` : ""}
           </dl>
           <p class="other-colors">${T.otherColors}</p>
+          ${p.promo ? `<div class="promo-box"><span class="promo-tag">${T.promoBadge}</span><strong>${T.promoTitle}</strong><ul>${T.promoRules.map(r => `<li>${r}</li>`).join("")}</ul><p>${T.promoMix}</p></div>` : ""}
           ${p.priceLabel
             ? `<p class="price"><span class="price-label">${T.priceLabel}</span><span class="price-value" dir="ltr">${esc(p.priceLabel)}</span></p>`
             : `<p class="price">${T.price}</p>`}

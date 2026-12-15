@@ -82,3 +82,8 @@ Voir aussi `README.md` pour la structure des fichiers et le format d'un produit.
 - Textes FR/AR dans `config.js`. Les produits de la mosaïque se changent dans `app.js` (liste `pick`).
 
 - Correction : les références 2021 et 2455 (sacs à dos, 1200 DA) étaient inversées ; photos, vidéos et descriptions échangées.
+
+## Promotion foire (déc. 2026)
+- Champ `"promo": true` dans `data/products.json` (32 modèles).
+- Badge « PROMO » sur la carte, filtre « Promos foire », encadré sur la fiche : -5 % de 50 à 99 pièces, -10 % dès 100 pièces, modèles combinables.
+- Pour retirer la promo après la foire : supprimer les champs `promo` (le filtre disparaît tout seul).
