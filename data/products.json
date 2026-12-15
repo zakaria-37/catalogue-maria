@@ -96,8 +96,7 @@
   "description": {
    "fr": "Pack 4 pièces : un grand sac transparent fumé et 3 trousses assorties.",
    "ar": "مجموعة من 4 قطع: حقيبة شفافة مدخنة كبيرة و3 حقائب زينة متناسقة."
-  },
-  "promo": true
+  }
  },
  {
   "id": "mb-380",
@@ -342,8 +341,7 @@
   "description": {
    "fr": "Sac à dos avec poches zippées et grand logo Maria Bag.",
    "ar": "حقيبة ظهر بجيوب بسحاب وشعار Maria Bag كبير."
-  },
-  "promo": true
+  }
  },
  {
   "id": "mb-0419",
