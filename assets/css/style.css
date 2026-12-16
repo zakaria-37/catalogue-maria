@@ -241,3 +241,7 @@ html[dir="rtl"] .tile-go { direction: rtl; }
 .promo-box ul { margin: 0 0 6px; padding-inline-start: 18px; font-weight: 700; }
 .promo-box p { margin: 0; font-size: .85rem; color: var(--muted); }
 .promo-tag { position: absolute; top: -11px; inset-inline-end: 14px; background: #c41e2d; color: #fff; font-size: .68rem; font-weight: 800; letter-spacing: .08em; padding: 3px 9px; border-radius: 999px; }
+
+/* Indice « son coupé » quand la vidéo démarre seule */
+.media-video .sound.hint { animation: soundHint 1.6s ease-in-out 3; box-shadow: 0 0 0 0 rgba(255,255,255,.6); }
+@keyframes soundHint { 0%,100% { box-shadow: 0 0 0 0 rgba(255,255,255,.55); } 50% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } }
