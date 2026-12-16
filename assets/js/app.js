@@ -173,7 +173,7 @@
       return `<div class="media media-yt" data-yt="${yt}"><img src="${img}" alt="${esc(p.ref)}">
         <button class="play" type="button" aria-label="${T.playVideo}"><span>▶</span>${T.playVideo}</button></div>`;
     }
-    // La vidéo démarre seule à l'ouverture de la fiche (voir product()), sans le son
+    // Rien n'est téléchargé tant que le client ne touche pas « ▶ » (économie de données en foire)
     return `<div class="media media-video media-tap" data-src="${esc(p.video)}"><img class="poster" src="${img}" alt="${esc(p.ref)}">
       <button class="play" type="button" aria-label="${T.playVideo}"><span>▶</span>${T.playVideo}</button></div>`;
   }
@@ -223,32 +223,21 @@
       <a class="btn-wa sticky-wa" href="${order}" target="_blank" rel="noopener">${WA_ICON}<span>${T.order}</span></a>`;
 
     const box = $(".media-tap");
-    const startVideo = (auto) => {
-      if (!box || !box.classList.contains("media-tap")) return;
+    if (box) box.addEventListener("click", () => {
       box.classList.remove("media-tap");
-      box.innerHTML = `<video loop playsinline muted autoplay preload="auto" disablepictureinpicture poster="${esc(p.imageHd || p.image)}"></video>
-        <button class="sound" type="button" aria-label="Son" aria-pressed="false">${MUTED_ICON}</button>`;
+      box.innerHTML = `<video loop playsinline preload="auto" disablepictureinpicture></video>
+        <button class="sound" type="button" aria-label="Son" aria-pressed="true">${SOUND_ICON}</button>`;
       const vid = $("video", box), btn = $(".sound", box);
-      const setSound = on => { vid.muted = !on; btn.innerHTML = on ? SOUND_ICON : MUTED_ICON; btn.setAttribute("aria-pressed", String(on)); btn.classList.toggle("hint", !on); };
-      vid.muted = true; vid.src = box.dataset.src;
+      vid.src = box.dataset.src;
       const tryPlay = () => { const pr = vid.play(); if (pr) pr.catch(() => {}); };
-      if (auto) {
-        // lancement automatique (ex. scan du QR code) : les navigateurs l'autorisent seulement sans le son
-        setSound(false); tryPlay();
-      } else {
-        // lancé par le geste du client : le son est permis ; sinon on relance sans le son
-        setSound(true); vid.play().catch(() => { setSound(false); tryPlay(); });
-      }
-      vid.addEventListener("click", () => {
-        if (vid.muted) { setSound(true); tryPlay(); } else if (vid.paused) tryPlay(); else vid.pause();
+      // lancé dans le geste du client : le son est permis ; sinon on relance sans le son
+      vid.play().catch(() => { vid.muted = true; btn.innerHTML = MUTED_ICON; btn.setAttribute("aria-pressed", "false"); tryPlay(); });
+      vid.addEventListener("click", () => vid.paused ? tryPlay() : vid.pause());
+      btn.addEventListener("click", () => {
+        vid.muted = !vid.muted; btn.innerHTML = vid.muted ? MUTED_ICON : SOUND_ICON;
+        btn.setAttribute("aria-pressed", String(!vid.muted)); tryPlay();
       });
-      btn.addEventListener("click", e => { e.stopPropagation(); setSound(vid.muted); tryPlay(); });
-    };
-    if (box) {
-      box.addEventListener("click", () => startVideo(false), { once: true });
-      // la vidéo démarre seule à l'ouverture de la fiche (scan du QR code), sans le son
-      startVideo(true);
-    }
+    }, { once: true });
     const yt = $(".media-yt");
     if (yt) yt.addEventListener("click", () => {
       yt.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt.dataset.yt}?autoplay=1&mute=1&loop=1&playlist=${yt.dataset.yt}&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(p.ref)}"></iframe>`;
