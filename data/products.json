@@ -1463,6 +1463,31 @@
   "promo": true
  },
  {
+  "ref": "MB-326",
+  "model": 1013,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport",
+   "ar": "حقيبة رياضية"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   750
+  ],
+  "description": {
+   "fr": "Sac de sport Maria Bag, poche avant zippée, deux anses et bandoulière réglable.",
+   "ar": "حقيبة رياضية Maria Bag، بجيب أمامي بسحاب ومقبضين وحزام كتف قابل للتعديل."
+  },
+  "promo": true,
+  "id": "mb-326",
+  "image": "images/produits/mb-326.webp",
+  "imageHd": "images/produits/mb-326-hd.webp",
+  "video": "videos/mb-326.mp4"
+ },
+ {
   "id": "mb-1213",
   "ref": "MB1213",
   "model": 969,
