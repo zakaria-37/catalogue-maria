@@ -394,7 +394,6 @@
   "promo": true
  },
  {
-  "id": "mb-726-pm",
   "ref": "MB-726 PM",
   "model": 4,
   "category": "sac-a-dos",
@@ -409,14 +408,15 @@
   "price": [
    1500
   ],
-  "image": "images/produits/mb-726-pm.webp",
-  "imageHd": "images/produits/mb-726-pm-hd.webp",
-  "video": "videos/mb-726-pm.mp4",
   "description": {
    "fr": "Sac à dos petit modèle avec poche avant zippée.",
    "ar": "حقيبة ظهر مقاس صغير بجيب أمامي بسحاب."
   },
-  "promo": true
+  "promo": true,
+  "id": "mb-726-pm",
+  "image": "images/produits/mb-726-pm.webp",
+  "imageHd": "images/produits/mb-726-pm-hd.webp",
+  "video": "videos/mb-726-pm.mp4"
  },
  {
   "id": "mb-2455",
@@ -1510,6 +1510,31 @@
    "ar": "حقيبة سفر مقاس صغير Maria Bag، بجيب أمامي بسحاب بشريط وردي وجيوب جانبية ومقبضين."
   },
   "promo": true
+ },
+ {
+  "ref": "2024 GM",
+  "model": 1012,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage grand modèle",
+   "ar": "حقيبة سفر مقاس كبير"
+  },
+  "color": {
+   "fr": "Gris anthracite",
+   "ar": "رمادي داكن"
+  },
+  "price": [
+   1700
+  ],
+  "description": {
+   "fr": "Sac de voyage grand modèle Maria Bag, grand volume, poche avant zippée, poches latérales zippées et deux anses solides.",
+   "ar": "حقيبة سفر مقاس كبير Maria Bag، سعة كبيرة، جيب أمامي بسحاب وجيوب جانبية بسحاب ومقبضان متينان."
+  },
+  "promo": true,
+  "id": "mb-2024-gm",
+  "image": "images/produits/mb-2024-gm.webp",
+  "imageHd": "images/produits/mb-2024-gm-hd.webp",
+  "video": "videos/mb-2024-gm.mp4"
  },
  {
   "id": "mb-1033",
