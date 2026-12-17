@@ -2210,5 +2210,293 @@
   "imageHd": "images/produits/ad30.webp",
   "video": "videos/ad30.mp4",
   "promo": true
+ },
+ {
+  "ref": "MB-397",
+  "model": 1017,
+  "category": "trousse",
+  "name": {
+   "fr": "Set de trousses de toilette",
+   "ar": "طقم حقائب أدوات الزينة"
+  },
+  "color": {
+   "fr": "Rose imprimé",
+   "ar": "وردي مطبوع"
+  },
+  "price": [
+   1600
+  ],
+  "description": {
+   "fr": "Set Maria Bag : sac transparent et trousses assorties, imprimé flacons rose.",
+   "ar": "طقم Maria Bag: حقيبة شفافة وحقائب متناسقة بطبعة قوارير وردية."
+  },
+  "id": "mb-397",
+  "image": "images/produits/mb-397.webp",
+  "imageHd": "images/produits/mb-397-hd.webp",
+  "video": "videos/mb-397.mp4"
+ },
+ {
+  "ref": "MB-2034",
+  "model": 1018,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1200
+  ],
+  "description": {
+   "fr": "Sac à dos Maria Bag avec poche avant zippée.",
+   "ar": "حقيبة ظهر Maria Bag بجيب أمامي بسحاب."
+  },
+  "id": "mb-2034",
+  "image": "images/produits/mb-2034.webp",
+  "imageHd": "images/produits/mb-2034-hd.webp",
+  "video": "videos/mb-2034.mp4"
+ },
+ {
+  "ref": "MB-2504",
+  "model": 1019,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos léger",
+   "ar": "حقيبة ظهر خفيفة"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   750
+  ],
+  "description": {
+   "fr": "Sac à dos léger Maria Bag, poche avant zippée.",
+   "ar": "حقيبة ظهر خفيفة Maria Bag بجيب أمامي بسحاب."
+  },
+  "id": "mb-2504",
+  "image": "images/produits/mb-2504.webp",
+  "imageHd": "images/produits/mb-2504-hd.webp",
+  "video": "videos/mb-2504.mp4"
+ },
+ {
+  "ref": "MB-2468",
+  "model": 1020,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos",
+   "ar": "حقيبة ظهر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1100
+  ],
+  "description": {
+   "fr": "Sac à dos Maria Bag, grande poche avant zippée.",
+   "ar": "حقيبة ظهر Maria Bag بجيب أمامي كبير بسحاب."
+  },
+  "id": "mb-2468",
+  "image": "images/produits/mb-2468.webp",
+  "imageHd": "images/produits/mb-2468-hd.webp",
+  "video": "videos/mb-2468.mp4"
+ },
+ {
+  "ref": "MB-1016",
+  "model": 1021,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos PC",
+   "ar": "حقيبة ظهر للحاسوب"
+  },
+  "color": {
+   "fr": "Rouge et noir",
+   "ar": "أحمر وأسود"
+  },
+  "price": [
+   1600
+  ],
+  "description": {
+   "fr": "Sac à dos PC MB Classic, fond renforcé en simili cuir.",
+   "ar": "حقيبة ظهر للحاسوب MB Classic بقاعدة مدعمة من الجلد الصناعي."
+  },
+  "id": "mb-1016",
+  "image": "images/produits/mb-1016.webp",
+  "imageHd": "images/produits/mb-1016-hd.webp",
+  "video": "videos/mb-1016.mp4"
+ },
+ {
+  "ref": "MB-3131",
+  "model": 1022,
+  "category": "sac-a-dos",
+  "name": {
+   "fr": "Sac à dos PC",
+   "ar": "حقيبة ظهر للحاسوب"
+  },
+  "color": {
+   "fr": "Bleu gris et noir",
+   "ar": "رمادي مزرق وأسود"
+  },
+  "price": [
+   2000
+  ],
+  "description": {
+   "fr": "Sac à dos PC Black Star, poignée renforcée.",
+   "ar": "حقيبة ظهر للحاسوب Black Star بمقبض مدعم."
+  },
+  "id": "mb-3131",
+  "image": "images/produits/mb-3131.webp",
+  "imageHd": "images/produits/mb-3131-hd.webp",
+  "video": "videos/mb-3131.mp4"
+ },
+ {
+  "ref": "MB-2068",
+  "model": 1023,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport",
+   "ar": "حقيبة رياضية"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   2200
+  ],
+  "description": {
+   "fr": "Sac de sport Maria Bag grand volume, poche zippée.",
+   "ar": "حقيبة رياضية Maria Bag بسعة كبيرة وجيب بسحاب."
+  },
+  "id": "mb-2068",
+  "image": "images/produits/mb-2068.webp",
+  "imageHd": "images/produits/mb-2068-hd.webp",
+  "video": "videos/mb-2068.mp4"
+ },
+ {
+  "ref": "IC2050",
+  "model": 1024,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de sport simili cuir",
+   "ar": "حقيبة رياضية جلد صناعي"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   2200
+  ],
+  "description": {
+   "fr": "Sac de sport en simili cuir, poignée et sangles.",
+   "ar": "حقيبة رياضية من الجلد الصناعي بمقبض وأحزمة."
+  },
+  "id": "ic2050",
+  "image": "images/produits/ic2050.webp",
+  "imageHd": "images/produits/ic2050-hd.webp",
+  "video": "videos/ic2050.mp4"
+ },
+ {
+  "ref": "MB-2045",
+  "model": 1025,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage",
+   "ar": "حقيبة سفر"
+  },
+  "color": {
+   "fr": "Bleu et gris",
+   "ar": "أزرق ورمادي"
+  },
+  "price": [
+   1500
+  ],
+  "description": {
+   "fr": "Sac de voyage MB Classic, imprimé damier bleu.",
+   "ar": "حقيبة سفر MB Classic بطبعة مربعات زرقاء."
+  },
+  "id": "mb-2045",
+  "image": "images/produits/mb-2045.webp",
+  "imageHd": "images/produits/mb-2045-hd.webp",
+  "video": "videos/mb-2045.mp4"
+ },
+ {
+  "ref": "MB-2222",
+  "model": 1026,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage",
+   "ar": "حقيبة سفر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   1500
+  ],
+  "description": {
+   "fr": "Sac de voyage MB Classic, deux anses et bandoulière.",
+   "ar": "حقيبة سفر MB Classic بمقبضين وحزام كتف."
+  },
+  "id": "mb-2222",
+  "image": "images/produits/mb-2222.webp",
+  "imageHd": "images/produits/mb-2222-hd.webp",
+  "video": "videos/mb-2222.mp4"
+ },
+ {
+  "ref": "2024 MM",
+  "model": 1027,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage moyen modèle",
+   "ar": "حقيبة سفر مقاس متوسط"
+  },
+  "color": {
+   "fr": "Bleu marine",
+   "ar": "أزرق داكن"
+  },
+  "price": [
+   1600
+  ],
+  "description": {
+   "fr": "Sac de voyage moyen modèle, grande poche avant zippée.",
+   "ar": "حقيبة سفر مقاس متوسط بجيب أمامي كبير بسحاب."
+  },
+  "id": "mb-2024-mm",
+  "image": "images/produits/mb-2024-mm.webp",
+  "imageHd": "images/produits/mb-2024-mm-hd.webp",
+  "video": "videos/mb-2024-mm.mp4"
+ },
+ {
+  "ref": "MB-1123",
+  "model": 1028,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage",
+   "ar": "حقيبة سفر"
+  },
+  "color": {
+   "fr": "Gris anthracite",
+   "ar": "رمادي داكن"
+  },
+  "price": [
+   1500
+  ],
+  "description": {
+   "fr": "Sac de voyage MB Classic, détails en simili cuir.",
+   "ar": "حقيبة سفر MB Classic بتفاصيل من الجلد الصناعي."
+  },
+  "id": "mb-1123",
+  "image": "images/produits/mb-1123.webp",
+  "imageHd": "images/produits/mb-1123-hd.webp",
+  "video": "videos/mb-1123.mp4"
  }
 ]
