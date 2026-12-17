@@ -1562,6 +1562,30 @@
   "video": "videos/mb-2024-gm.mp4"
  },
  {
+  "ref": "MB-2482",
+  "model": 1016,
+  "category": "voyage",
+  "name": {
+   "fr": "Sac de voyage",
+   "ar": "حقيبة سفر"
+  },
+  "color": {
+   "fr": "Noir",
+   "ar": "أسود"
+  },
+  "price": [
+   2000
+  ],
+  "description": {
+   "fr": "Sac de voyage Black Star, grande poche avant zippée et deux anses solides.",
+   "ar": "حقيبة سفر Black Star، بجيب أمامي كبير بسحاب ومقبضين متينين."
+  },
+  "id": "mb-2482",
+  "image": "images/produits/mb-2482.webp",
+  "imageHd": "images/produits/mb-2482-hd.webp",
+  "video": "videos/mb-2482.mp4"
+ },
+ {
   "id": "mb-1033",
   "ref": "MB1033",
   "model": 988,
