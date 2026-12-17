@@ -2165,5 +2165,26 @@
   "imageHd": "images/produits/ad29.webp",
   "video": "videos/ad29.mp4",
   "promo": true
+ },
+ {
+  "ref": "AD30",
+  "model": 1015,
+  "category": "sac-a-main",
+  "name": {
+   "fr": "Sac femme Monaco",
+   "ar": "حقيبة نسائية موناكو"
+  },
+  "color": {
+   "fr": "",
+   "ar": ""
+  },
+  "price": [
+   2200
+  ],
+  "id": "ad30",
+  "image": "images/produits/ad30.webp",
+  "imageHd": "images/produits/ad30.webp",
+  "video": "videos/ad30.mp4",
+  "promo": true
  }
 ]
