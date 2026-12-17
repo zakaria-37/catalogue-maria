@@ -2157,9 +2157,13 @@
    "fr": "",
    "ar": ""
   },
+  "price": [
+   2200
+  ],
   "id": "ad29",
   "image": "images/produits/ad29.webp",
   "imageHd": "images/produits/ad29-hd.webp",
-  "video": "videos/ad29.mp4"
+  "video": "videos/ad29.mp4",
+  "promo": true
  }
 ]
