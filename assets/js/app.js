@@ -223,21 +223,35 @@
       <a class="btn-wa sticky-wa" href="${order}" target="_blank" rel="noopener">${WA_ICON}<span>${T.order}</span></a>`;
 
     const box = $(".media-tap");
-    if (box) box.addEventListener("click", () => {
+    const startVideo = (auto) => {
+      if (!box || !box.classList.contains("media-tap")) return;
       box.classList.remove("media-tap");
-      box.innerHTML = `<video loop playsinline preload="auto" disablepictureinpicture></video>
+      box.innerHTML = `<video loop playsinline preload="auto" disablepictureinpicture${auto ? " muted autoplay" : ""}></video>
         <button class="sound" type="button" aria-label="Son" aria-pressed="true">${SOUND_ICON}</button>`;
       const vid = $("video", box), btn = $(".sound", box);
-      vid.src = box.dataset.src;
+      const setSound = on => { vid.muted = !on; btn.innerHTML = on ? SOUND_ICON : MUTED_ICON; btn.setAttribute("aria-pressed", String(on)); };
       const tryPlay = () => { const pr = vid.play(); if (pr) pr.catch(() => {}); };
-      // lancé dans le geste du client : le son est permis ; sinon on relance sans le son
-      vid.play().catch(() => { vid.muted = true; btn.innerHTML = MUTED_ICON; btn.setAttribute("aria-pressed", "false"); tryPlay(); });
-      vid.addEventListener("click", () => vid.paused ? tryPlay() : vid.pause());
-      btn.addEventListener("click", () => {
-        vid.muted = !vid.muted; btn.innerHTML = vid.muted ? MUTED_ICON : SOUND_ICON;
-        btn.setAttribute("aria-pressed", String(!vid.muted)); tryPlay();
+      vid.src = box.dataset.src;
+      if (auto) {
+        // ouverture par le QR code : les téléphones n'autorisent le démarrage seul que sans le son
+        setSound(false); tryPlay();
+      } else {
+        // lancé dans le geste du client : le son est permis ; sinon on relance sans le son
+        vid.play().catch(() => { setSound(false); tryPlay(); });
+      }
+      vid.addEventListener("click", () => {
+        if (vid.muted && auto) { setSound(true); tryPlay(); auto = false; } else if (vid.paused) tryPlay(); else vid.pause();
       });
-    }, { once: true });
+      btn.addEventListener("click", e => { e.stopPropagation(); setSound(vid.muted); tryPlay(); });
+    };
+    if (box) {
+      box.addEventListener("click", () => startVideo(false), { once: true });
+      // Démarrage automatique seulement quand la fiche est ouverte par le scan du QR code
+      // (pas de page précédente du catalogue), ou avec ?qr=1 dans l'adresse.
+      let fromSite = false;
+      try { fromSite = !!document.referrer && new URL(document.referrer).host === location.host; } catch (e) {}
+      if (!fromSite || params.get("qr") === "1") startVideo(true);
+    }
     const yt = $(".media-yt");
     if (yt) yt.addEventListener("click", () => {
       yt.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt.dataset.yt}?autoplay=1&mute=1&loop=1&playlist=${yt.dataset.yt}&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(p.ref)}"></iframe>`;

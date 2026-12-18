@@ -87,3 +87,7 @@ Voir aussi `README.md` pour la structure des fichiers et le format d'un produit.
 - Champ `"promo": true` dans `data/products.json` (32 modèles avec 2024 GM et MB-326 ; MB-G518 et MB-324 exclus).
 - Badge « PROMO » sur la carte, filtre « Promos foire », encadré sur la fiche : -5 % de 50 à 99 pièces, -10 % dès 100 pièces, modèles combinables.
 - Pour retirer la promo après la foire : supprimer les champs `promo` (le filtre disparaît tout seul).
+
+## Vidéo automatique au scan du QR code (18 déc. 2026)
+- Fiche ouverte par le scan du QR code (pas de page précédente du catalogue) ou avec `?qr=1` : la vidéo démarre seule, sans le son (règle des téléphones) ; un toucher sur la vidéo ou le haut-parleur active le son.
+- Fiche ouverte depuis le catalogue : la vidéo reste au toucher de « ▶ ».
